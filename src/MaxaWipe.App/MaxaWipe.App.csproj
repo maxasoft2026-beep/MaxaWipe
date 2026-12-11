@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\MaxaWipe.Core\MaxaWipe.Core.csproj" />
+    <ProjectReference Include="..\MaxaWipe.Cleanup\MaxaWipe.Cleanup.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>MaxaWipe</AssemblyName>
+    <RootNamespace>MaxaWipe.App</RootNamespace>
+    <!-- Администраторски права: нужни за почистване в HKLM, Prefetch, деинсталиране. -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Първата версия – само български и английски. -->
+    <SatelliteResourceLanguages>bg</SatelliteResourceLanguages>
+    <!-- Светла/тъмна тема по Windows (Fluent ThemeMode в WPF – още с пометка „експериментално“). -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <!-- Иконата и логото: кошче в стила и цветовете на MaxaBlock; правят се с tools\make-icon.ps1. -->
+    <ApplicationIcon>Assets\maxawipe.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\maxawipe.ico" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+
+</Project>

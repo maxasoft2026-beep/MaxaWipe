@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Btn_Help" xml:space="preserve"><value>Help</value></data>
+  <data name="Btn_Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Btn_OtherLanguage" xml:space="preserve"><value>Български</value></data>
+  <data name="Tip_ComingLater" xml:space="preserve"><value>Coming in a later version.</value></data>
+  <data name="Tab_Programs" xml:space="preserve"><value>Programs</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>General cleanup</value></data>
+  <data name="Btn_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Tip_Search" xml:space="preserve"><value>Search programs</value></data>
+  <data name="Btn_CleanSelected" xml:space="preserve"><value>Clean selected</value></data>
+  <data name="Btn_UninstallSelected" xml:space="preserve"><value>Uninstall selected</value></data>
+  <data name="Btn_CleanAndUninstall" xml:space="preserve"><value>Clean and uninstall</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>Program</value></data>
+  <data name="Col_Publisher" xml:space="preserve"><value>Publisher</value></data>
+  <data name="Col_Size" xml:space="preserve"><value>Size</value></data>
+  <data name="Col_Cleanable" xml:space="preserve"><value>Can be cleaned</value></data>
+  <data name="Col_Version" xml:space="preserve"><value>Version</value></data>
+  <data name="Btn_CleanThis" xml:space="preserve"><value>Clean this program</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Prog_Loading" xml:space="preserve"><value>Reading programs…</value></data>
+  <data name="Prog_Scanning" xml:space="preserve"><value>Checking {0} / {1}…</value></data>
+  <data name="Prog_Count" xml:space="preserve"><value>{0} programs (Store: {1})</value></data>
+  <data name="Prog_Checked" xml:space="preserve"><value>Checked: {0} programs, to clean {1}</value></data>
+  <data name="Prog_Running" xml:space="preserve"><value>running now – close it to clean it</value></data>
+  <data name="Prog_NothingToClean" xml:space="preserve"><value>Nothing to clean for the selected programs (or the categories are unchecked).</value></data>
+  <data name="Prog_ShortCache" xml:space="preserve"><value>cache</value></data>
+  <data name="Prog_ShortLogs" xml:space="preserve"><value>logs</value></data>
+  <data name="Prog_ShortCrash" xml:space="preserve"><value>crashes</value></data>
+  <data name="Prog_None" xml:space="preserve"><value>none</value></data>
+  <data name="Prog_CatCache" xml:space="preserve"><value>Cache and temporary files</value></data>
+  <data name="Prog_CatLogs" xml:space="preserve"><value>Logs</value></data>
+  <data name="Prog_CatCrash" xml:space="preserve"><value>Crash reports</value></data>
+  <data name="Prog_CatHistory" xml:space="preserve"><value>History and recent files</value></data>
+  <data name="Prog_CatCookies" xml:space="preserve"><value>Cookies and website logins</value></data>
+  <data name="Prog_CatPasswords" xml:space="preserve"><value>Saved passwords</value></data>
+  <data name="Prog_LaterNote" xml:space="preserve"><value>(history, cookies and passwords – only for programs in the known database)</value></data>
+  <data name="Prog_SyncNote" xml:space="preserve"><value>If the browser syncs with an account, the data may come back from the cloud – MaxaWipe deletes only on this computer.</value></data>
+  <data name="Prog_ShortHistory" xml:space="preserve"><value>history</value></data>
+  <data name="Prog_ShortCookies" xml:space="preserve"><value>cookies</value></data>
+  <data name="Prog_ShortPasswords" xml:space="preserve"><value>passwords</value></data>
+  <data name="Prog_ConfirmPasswords" xml:space="preserve"><value>WARNING: the SAVED PASSWORDS and autofill data (addresses, cards) of these will be deleted:
+
+{0}
+
+This CANNOT be undone. If you do not remember them or have no copy (e.g. in an account or a password manager), you will not be able to sign in to the websites.
+
+Really delete them?</value></data>
+  <data name="Cat_ProgHistory" xml:space="preserve"><value>History</value></data>
+  <data name="Help_ProgHistory" xml:space="preserve"><value>Browsing history and the program’s recent files (for browsers: visited pages, sessions, address bar suggestions). Bookmarks are NOT touched. The program must be closed.</value></data>
+  <data name="Cat_ProgCookies" xml:space="preserve"><value>Cookies and site data</value></data>
+  <data name="Help_ProgCookies" xml:space="preserve"><value>Cookies and the data websites keep in the browser. After deleting them you will be signed out of your website accounts. Unchecked by default.</value></data>
+  <data name="Cat_ProgPasswords" xml:space="preserve"><value>Passwords and autofill</value></data>
+  <data name="Help_ProgPasswords" xml:space="preserve"><value>Passwords saved in the browser and form autofill data (addresses, cards). Deletion CANNOT be undone – a second confirmation is required. If the browser syncs with an account, the passwords may come back from the cloud. Unchecked by default.</value></data>
+  <data name="Cat_BrowserCache" xml:space="preserve"><value>Browsers – cache</value></data>
+  <data name="Help_BrowserCache" xml:space="preserve"><value>The cache of Chrome, Edge, Firefox, Brave, Opera and Vivaldi (all profiles) – copies of pages and pictures. History, cookies and passwords are NOT touched (they are in the Programs tab). If the browser is running – unchecked.</value></data>
+  <data name="Cat_WindowsApps" xml:space="preserve"><value>Paint and WordPad – recent files</value></data>
+  <data name="Help_WindowsApps" xml:space="preserve"><value>The “Recent files” lists of the built-in Windows programs (Paint, WordPad).</value></data>
+  <data name="Prog_Later" xml:space="preserve"><value>coming in a later version (known database for browsers, Office, etc.)</value></data>
+  <data name="Prog_LaterPasswords" xml:space="preserve"><value>coming in a later version – NOT checked by default, deletion cannot be undone</value></data>
+  <data name="Cat_ProgCache" xml:space="preserve"><value>Cache</value></data>
+  <data name="Help_ProgCache" xml:space="preserve"><value>Subfolders named Cache, Code Cache, GPUCache, Temp etc. in the program’s folders (AppData, ProgramData). Only their content is deleted; the program recreates it. Settings are not touched. If the program is running – unchecked.</value></data>
+  <data name="Cat_ProgLogs" xml:space="preserve"><value>Logs</value></data>
+  <data name="Help_ProgLogs" xml:space="preserve"><value>The program’s Logs / Log subfolders – records of its work (they may contain file names, websites, accounts). Only the content is deleted.</value></data>
+  <data name="Cat_ProgCrash" xml:space="preserve"><value>Crashes</value></data>
+  <data name="Help_ProgCrash" xml:space="preserve"><value>The program’s Crashpad, CrashReports, Crashes subfolders – crash reports and memory dumps. Only the content is deleted.</value></data>
+  <data name="Btn_UninstallThis" xml:space="preserve"><value>Uninstall…</value></data>
+  <data name="Un_Title" xml:space="preserve"><value>MaxaWipe – complete uninstall</value></data>
+  <data name="Un_Intro" xml:space="preserve"><value>Click “Uninstall”. First a Windows restore point is created, then the program’s own uninstaller runs, and finally the leftovers are shown – nothing is deleted without confirmation.</value></data>
+  <data name="Un_Step1" xml:space="preserve"><value>Windows restore point</value></data>
+  <data name="Un_Step2" xml:space="preserve"><value>The program’s uninstaller</value></data>
+  <data name="Un_Step2Forced" xml:space="preserve"><value>Forced uninstall (without the uninstaller)</value></data>
+  <data name="Un_Step3" xml:space="preserve"><value>Searching for leftovers</value></data>
+  <data name="Un_Step4" xml:space="preserve"><value>Cleaning the leftovers</value></data>
+  <data name="Un_Start" xml:space="preserve"><value>Uninstall</value></data>
+  <data name="Un_UninstallerDone" xml:space="preserve"><value>The uninstaller has finished</value></data>
+  <data name="Un_CleanLeftovers" xml:space="preserve"><value>Clean leftovers</value></data>
+  <data name="Un_Force" xml:space="preserve"><value>Forced (without the uninstaller)</value></data>
+  <data name="Help_Force" xml:space="preserve"><value>The program’s uninstaller is NOT run – the folder, records and everything else of the program are searched for and removed directly. For programs with a missing or broken uninstaller. Risk: drivers or shared files the program installed may remain; that is why a restore point is created first.</value></data>
+  <data name="Un_AskClose" xml:space="preserve"><value>“{0}” is running. Close it (like with the X button)? Unsaved work in it may be lost.</value></data>
+  <data name="Un_AskKill" xml:space="preserve"><value>{0} processes of the program do not close. Force them to stop?</value></data>
+  <data name="Un_Cancelled" xml:space="preserve"><value>Cancelled – nothing was changed.</value></data>
+  <data name="Un_RestoreWorking" xml:space="preserve"><value>Creating a restore point (may take up to a minute)…</value></data>
+  <data name="Un_AskNoRestoreDisabled" xml:space="preserve"><value>System Restore is turned off on this computer, so no restore point can be created (MaxaWipe does not turn it on by itself).
+
+Continue WITHOUT a restore point?</value></data>
+  <data name="Un_AskNoRestoreFailed" xml:space="preserve"><value>The restore point could not be created (code {0}).
+
+Continue WITHOUT a restore point?</value></data>
+  <data name="Un_Running" xml:space="preserve"><value>The program’s uninstaller is running – follow its windows. If it has finished but MaxaWipe is still waiting, click “The uninstaller has finished”.</value></data>
+  <data name="Un_AskForceStill" xml:space="preserve"><value>The uninstaller has finished, but the program is still in the Windows list (cancelled or failed).
+
+Do a forced uninstall (remove the folder, records and leftovers without the uninstaller)?</value></data>
+  <data name="Un_StillInstalled" xml:space="preserve"><value>The program stays installed.</value></data>
+  <data name="Un_AskForceNoUninstaller" xml:space="preserve"><value>The program’s uninstaller is missing or cannot be started.
+
+Do a forced uninstall (remove the folder, records and leftovers)?</value></data>
+  <data name="Un_Searching" xml:space="preserve"><value>Searching for leftovers…</value></data>
+  <data name="Un_NoLeftovers" xml:space="preserve"><value>No leftovers – the program has been removed completely.</value></data>
+  <data name="Un_LeftoversFound" xml:space="preserve"><value>This is what remains of the program (nothing has been deleted yet). Sure items are checked, doubtful ones are not. Click “Clean leftovers”.</value></data>
+  <data name="Cat_LeftFolders" xml:space="preserve"><value>Folders and files</value></data>
+  <data name="Help_LeftFolders" xml:space="preserve"><value>The program folder and its data folders (Program Files, AppData, ProgramData) – by the exact program name. The empty publisher folder above them is removed too. Files in use – at restart.</value></data>
+  <data name="Cat_LeftRegistry" xml:space="preserve"><value>Registry</value></data>
+  <data name="Help_LeftRegistry" xml:space="preserve"><value>The program’s record in the Windows list and its settings in Software\Publisher\Program (HKCU and HKLM).</value></data>
+  <data name="Cat_LeftAutostart" xml:space="preserve"><value>Autostart</value></data>
+  <data name="Help_LeftAutostart" xml:space="preserve"><value>Run / RunOnce entries that start a file from the program folder when you sign in to Windows.</value></data>
+  <data name="Cat_LeftShortcuts" xml:space="preserve"><value>Shortcuts</value></data>
+  <data name="Help_LeftShortcuts" xml:space="preserve"><value>Shortcuts in Start and on the desktop that point to the program folder.</value></data>
+  <data name="Cat_LeftShell" xml:space="preserve"><value>Context menu, COM and associations</value></data>
+  <data name="Help_LeftShell" xml:space="preserve"><value>Right-click menu commands, Explorer extensions (COM), App Paths – whose file is in the program folder. File associations (ProgID) are unchecked – they may be shared.</value></data>
+  <data name="Cat_LeftServices" xml:space="preserve"><value>Services</value></data>
+  <data name="Help_LeftServices" xml:space="preserve"><value>Windows services whose file is in the program folder – they are stopped and removed.</value></data>
+  <data name="Cat_LeftTasks" xml:space="preserve"><value>Scheduled tasks</value></data>
+  <data name="Help_LeftTasks" xml:space="preserve"><value>Task Scheduler tasks that start a file from the program folder (e.g. update checks).</value></data>
+  <data name="Cat_LeftShared" xml:space="preserve"><value>Shared – not touched</value></data>
+  <data name="Help_LeftShared" xml:space="preserve"><value>Things that look like the program but are shared (system folders, folders with other programs, shared components such as Visual C++ and .NET). Shown only.</value></data>
+  <data name="Un_RestoreOpt" xml:space="preserve"><value>Create a restore point</value></data>
+  <data name="Help_RestoreOpt" xml:space="preserve"><value>Before uninstalling, Windows creates a restore point (up to about a minute). If something goes wrong, System Restore can bring the computer back to the earlier state – programs, drivers and registry (personal files are not touched). Optional – without it it is faster, but there is no way back.</value></data>
+  <data name="Un_Step1Skipped" xml:space="preserve"><value>Restore point – skipped (optional)</value></data>
+  <data name="Batch_Title" xml:space="preserve"><value>MaxaWipe – batch uninstall</value></data>
+  <data name="Batch_Header" xml:space="preserve"><value>Uninstalling {0} programs</value></data>
+  <data name="Batch_HeaderUsage" xml:space="preserve"><value>Cleaning and uninstalling {0} programs</value></data>
+  <data name="Batch_Intro" xml:space="preserve"><value>The programs are uninstalled one after another (silently where possible). At the end all leftovers are shown together – nothing is deleted without confirmation.</value></data>
+  <data name="Batch_IntroUsage" xml:space="preserve"><value>The programs are uninstalled one after another (silently where possible). At the end all leftovers and the traces that the programs were used (Prefetch, UserAssist, MUICache, Jump Lists, firewall…) are shown together – nothing is deleted without confirmation.</value></data>
+  <data name="Batch_Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Batch_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Batch_Cancelling" xml:space="preserve"><value>Stopping after the current program (a running uninstaller is not interrupted)…</value></data>
+  <data name="Batch_Silent" xml:space="preserve"><value>Silently where possible</value></data>
+  <data name="Help_Silent" xml:space="preserve"><value>Uninstallers that allow it run without windows: a recorded quiet command, MSI (/qn), Inno Setup (/VERYSILENT), NSIS (/S) – the type is recognised from the file itself. The others run normally and the queue waits while you go through their windows. The computer never restarts by itself.</value></data>
+  <data name="Batch_ColState" xml:space="preserve"><value>State</value></data>
+  <data name="Batch_Running" xml:space="preserve"><value>Uninstalling… If an uninstaller opens windows, follow them. If it has finished but the queue is waiting, click “The uninstaller has finished”.</value></data>
+  <data name="Batch_St_Waiting" xml:space="preserve"><value>waiting</value></data>
+  <data name="Batch_St_Running" xml:space="preserve"><value>uninstalling…</value></data>
+  <data name="Batch_St_Removed" xml:space="preserve"><value>uninstalled</value></data>
+  <data name="Batch_St_NeedsForce" xml:space="preserve"><value>uninstaller missing or failed</value></data>
+  <data name="Batch_St_Skipped" xml:space="preserve"><value>skipped (cancelled)</value></data>
+  <data name="Batch_St_Failed" xml:space="preserve"><value>error</value></data>
+  <data name="Batch_SilentMark" xml:space="preserve"><value>(silent)</value></data>
+  <data name="Batch_Reboot" xml:space="preserve"><value>needs restart</value></data>
+  <data name="Batch_Forced" xml:space="preserve"><value>forced</value></data>
+  <data name="Batch_NoLeftovers" xml:space="preserve"><value>no leftovers</value></data>
+  <data name="Batch_Cleaned" xml:space="preserve"><value>leftovers cleaned: {0}</value></data>
+  <data name="Batch_Pending" xml:space="preserve"><value>at restart: {0}</value></data>
+  <data name="Batch_Failed" xml:space="preserve"><value>failed: {0}</value></data>
+  <data name="Batch_RebootNote" xml:space="preserve"><value>Some programs need a Windows restart to finish uninstalling. MaxaWipe does not restart by itself – do it when convenient.</value></data>
+  <data name="Batch_NothingRemoved" xml:space="preserve"><value>No program was uninstalled – nothing to clean.</value></data>
+  <data name="Batch_AskShared" xml:space="preserve"><value>The selection contains SHARED COMPONENTS used by other programs too:
+
+{0}
+
+If you remove them, some programs may stop working. Continue?</value></data>
+  <data name="Batch_AskClose" xml:space="preserve"><value>These programs are running:
+
+{0}
+
+Close them (like with the X button)? Unsaved work in them may be lost.</value></data>
+  <data name="Batch_AskForce" xml:space="preserve"><value>For these programs the uninstaller is missing, did not start or did not remove them:
+
+{0}
+
+Do a forced uninstall for them (remove the folders, records and leftovers)?</value></data>
+  <data name="Cat_Usage" xml:space="preserve"><value>Usage traces</value></data>
+  <data name="Help_Usage" xml:space="preserve"><value>Windows remembers that the program was run even after it is uninstalled: Prefetch, UserAssist (the Start menu counter), MUICache, Compatibility Assistant, Jump Lists, firewall rules. Only records for files from this program’s folder are removed.</value></data>
+  <data name="Prev_Title" xml:space="preserve"><value>MaxaWipe – dry run preview</value></data>
+  <data name="Prev_Intro" xml:space="preserve"><value>This will be deleted (nothing has been deleted yet). Uncheck anything you want to keep and click “Clean”.</value></data>
+  <data name="Msg_GeneralStart" xml:space="preserve"><value>Click “Preview (dry run)”. The program will only search for traces and list them – nothing is deleted until you click “Clean”.</value></data>
+  <data name="Help_DryRun" xml:space="preserve"><value>Searches for the traces Windows leaves and lists them by type, with count and size. NOTHING is deleted. Sure traces are checked; doubtful ones (that you may want to keep) are unchecked. You can change the checks.</value></data>
+  <data name="Gen_NotAdmin" xml:space="preserve"><value>The program is running without administrator rights. Not checked: Prefetch, C:\Windows\Temp, shared crash reports, Minidump and MEMORY.DMP, drive letter records.</value></data>
+  <data name="Gen_Secure" xml:space="preserve"><value>Secure delete (overwrite)</value></data>
+  <data name="Help_Secure" xml:space="preserve"><value>Before deleting, the content of the files (temporary files, crash reports, Recycle Bin) is overwritten with random data so it cannot be recovered with a recovery tool. Slower. On SSDs overwriting is not guaranteed – the drive decides where it writes. Registry records are removed either way.</value></data>
+  <data name="Gen_Scanning" xml:space="preserve"><value>Searching… (nothing is deleted)</value></data>
+  <data name="Gen_Cleaning" xml:space="preserve"><value>Cleaning…</value></data>
+  <data name="Gen_Found" xml:space="preserve"><value>Found: {0} traces, {1}</value></data>
+  <data name="Gen_NothingFound" xml:space="preserve"><value>No traces found.</value></data>
+  <data name="Gen_Count" xml:space="preserve"><value>{0} items</value></data>
+  <data name="Gen_CountSize" xml:space="preserve"><value>{0} items, {1}</value></data>
+  <data name="Gen_BinItems" xml:space="preserve"><value>{0} – {1} items</value></data>
+  <data name="Gen_Selected" xml:space="preserve"><value>Selected: {0} ({1})</value></data>
+  <data name="Gen_Confirm" xml:space="preserve"><value>{0} checked items ({1}) will be deleted.
+This cannot be undone.
+
+Continue?</value></data>
+  <data name="Gen_Done" xml:space="preserve"><value>Cleaned: {0} ({1} freed).</value></data>
+  <data name="Gen_DonePending" xml:space="preserve"><value>In use right now – will be deleted the next time Windows starts: {0}.</value></data>
+  <data name="Gen_DoneFailed" xml:space="preserve"><value>Failed (in use or no access): {0}. Close the programs that may be using them and try again.</value></data>
+  <data name="Cat_Recent" xml:space="preserve"><value>Recent files</value></data>
+  <data name="Help_Recent" xml:space="preserve"><value>Shortcuts in the Windows and Office “Recent” folders (%APPDATA%\Microsoft\Windows\Recent and \Office\Recent): which files and folders you opened. The files themselves are not touched. Safe.</value></data>
+  <data name="Cat_RecentDocs" xml:space="preserve"><value>Explorer – recent documents (RecentDocs)</value></data>
+  <data name="Help_RecentDocs" xml:space="preserve"><value>The registry list Explorer and the Start menu use to show recent documents by type (.docx, .jpg …). Safe – Windows starts the list again.</value></data>
+  <data name="Cat_JumpList" xml:space="preserve"><value>Jump Lists – recent items</value></data>
+  <data name="Help_JumpList" xml:space="preserve"><value>Recent files in the list you get by right-clicking a program on the taskbar (Explorer, Word, Excel, Notepad …) and in Quick access. Removed one by one; pinned items stay.</value></data>
+  <data name="Cat_JumpListFiles" xml:space="preserve"><value>Jump Lists – whole lists</value></data>
+  <data name="Help_JumpListFiles" xml:space="preserve"><value>The whole list files of all programs. A more complete cleanup, but PINNED items are lost too – that is why it is unchecked. Windows creates the lists again.</value></data>
+  <data name="Cat_JumpListReport" xml:space="preserve"><value>Jump Lists – for information only</value></data>
+  <data name="Help_JumpListReport" xml:space="preserve"><value>Lists of unknown programs that contain what was searched for. Shown only.</value></data>
+  <data name="Cat_Office" xml:space="preserve"><value>Office {0} – recent files</value></data>
+  <data name="Help_Office" xml:space="preserve"><value>The “Recent” list of the Office program (files and folders). Only the records are removed; the files themselves are not touched.</value></data>
+  <data name="Cat_Dialogs" xml:space="preserve"><value>Open / Save as dialogs</value></data>
+  <data name="Help_Dialogs" xml:space="preserve"><value>Windows remembers the last files and folders in the Open and Save as dialogs of all programs. After cleaning, the dialogs open in the default folder.</value></data>
+  <data name="Cat_TypedPaths" xml:space="preserve"><value>Explorer – address bar</value></data>
+  <data name="Help_TypedPaths" xml:space="preserve"><value>Paths you typed in the Explorer address bar. Safe.</value></data>
+  <data name="Cat_RunMru" xml:space="preserve"><value>Run (Win+R)</value></data>
+  <data name="Help_RunMru" xml:space="preserve"><value>Commands typed in the Run window (Win+R). Safe.</value></data>
+  <data name="Cat_Shellbags" xml:space="preserve"><value>Browsed folders (shellbags)</value></data>
+  <data name="Help_Shellbags" xml:space="preserve"><value>Explorer remembers every folder you browsed (even on USB drives and deleted folders) together with its view. After cleaning, Explorer also forgets the view of these folders (icon size, sorting) – they go back to default.</value></data>
+  <data name="Cat_Prefetch" xml:space="preserve"><value>Prefetch</value></data>
+  <data name="Help_Prefetch" xml:space="preserve"><value>C:\Windows\Prefetch – Windows remembers which programs you ran and which files they read. Deleting is safe, but programs start a little slower next time – that is why it is unchecked. Needs administrator rights.</value></data>
+  <data name="Cat_MountManager" xml:space="preserve"><value>Drive letters from VeraCrypt / MaxaVault</value></data>
+  <data name="Help_MountManager" xml:space="preserve"><value>Registry records (HKLM\SYSTEM\MountedDevices) showing that encrypted containers were opened on this computer, and with which letters. Records of containers open right now are not touched. Needs administrator rights.</value></data>
+  <data name="Cat_MountPoints2" xml:space="preserve"><value>Explorer – volumes (MountPoints2)</value></data>
+  <data name="Help_MountPoints2" xml:space="preserve"><value>Explorer remembers the volumes of encrypted containers. Safe.</value></data>
+  <data name="Cat_Thumbs" xml:space="preserve"><value>Thumbnail and icon cache</value></data>
+  <data name="Help_Thumbs" xml:space="preserve"><value>Small pictures of photos, videos and documents that Windows keeps – even of files that are gone or were on a USB drive. Windows recreates them when needed. Files used by Explorer are deleted the next time Windows starts.</value></data>
+  <data name="Cat_TempUser" xml:space="preserve"><value>Temporary files – user</value></data>
+  <data name="Help_TempUser" xml:space="preserve"><value>The user’s %TEMP% folder. Only items unchanged for more than 24 hours are checked (can be changed in Settings); newer ones may be in use by an open program – unchecked. Files in use are skipped.</value></data>
+  <data name="Cat_TempWindows" xml:space="preserve"><value>Temporary files – Windows</value></data>
+  <data name="Help_TempWindows" xml:space="preserve"><value>C:\Windows\Temp. As with the user’s temporary files – only items older than 24 hours are checked. Needs administrator rights.</value></data>
+  <data name="Cat_Crash" xml:space="preserve"><value>Crash reports</value></data>
+  <data name="Help_Crash" xml:space="preserve"><value>Windows Error Reporting files (WER) and memory dumps after crashes (CrashDumps, Minidump, MEMORY.DMP). They may contain parts of open files. Only needed when looking for the cause of a crash.</value></data>
+  <data name="Cat_Bin" xml:space="preserve"><value>Recycle Bin</value></data>
+  <data name="Help_Bin" xml:space="preserve"><value>Empties the Recycle Bin on every drive. With “Secure delete” the content is overwritten first, and the records (name, path, deletion date) are removed too.</value></data>
+  <data name="Btn_DryRun" xml:space="preserve"><value>Preview (dry run)</value></data>
+  <data name="Btn_Clean" xml:space="preserve"><value>Clean</value></data>
+  <data name="Msg_NotAdmin" xml:space="preserve"><value>running without administrator rights – some cleanup will not be possible</value></data>
+  <data name="Msg_About" xml:space="preserve"><value>{0} {1} {2}
+
+Cleans the traces Windows and programs leave on disk and uninstalls programs completely.
+Free software.</value></data>
+  <data name="Err_SettingsSave" xml:space="preserve"><value>The settings could not be saved.</value></data>
+  <data name="Cat_WinCreds" xml:space="preserve"><value>Windows saved passwords</value></data>
+  <data name="Help_WinCreds" xml:space="preserve"><value>The entries in Windows Credential Manager: network shares and NAS, Remote Desktop, Git, Office, OneDrive and other programs. Only the names, user, type and date are shown – THE PASSWORDS THEMSELVES ARE NEVER READ. All are unchecked. Deletion CANNOT be undone and needs a second confirmation. ⚠ = you will have to sign in again (Microsoft account, OneDrive, Office, Teams, Xbox). The entries of the user MaxaWipe runs as are shown. “Web Credentials” (old Internet Explorer/Edge) are not included.</value></data>
+  <data name="CredKind_Generic" xml:space="preserve"><value>generic</value></data>
+  <data name="CredKind_Domain" xml:space="preserve"><value>Windows (network)</value></data>
+  <data name="CredKind_Cert" xml:space="preserve"><value>certificate</value></data>
+  <data name="CredKind_Other" xml:space="preserve"><value>other</value></data>
+  <data name="Cred_CriticalNote" xml:space="preserve"><value>⚠ After deletion the program (Microsoft account, OneDrive, Office, Teams, Xbox …) will ask you to sign in again.</value></data>
+  <data name="Cred_Confirm" xml:space="preserve"><value>WARNING: {0} Windows saved passwords will be deleted PERMANENTLY:
+
+{1}
+
+If you want a backup, press “No” and then “Back up passwords (Windows)…”.
+Delete them?</value></data>
+  <data name="Cred_ConfirmCritical" xml:space="preserve"><value>⚠ Some of them belong to accounts – you will have to sign in again.</value></data>
+  <data name="Btn_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Btn_About" xml:space="preserve"><value>About…</value></data>
+  <data name="Prog_SelfUninstall" xml:space="preserve"><value>MaxaWipe cannot uninstall itself – the program would stop halfway.
+To remove it, use Windows “Programs and Features” (or “Apps” in Windows Settings). The MaxaWipe uninstaller also removes its settings.</value></data>
+  <data name="Set_Title" xml:space="preserve"><value>Settings – MaxaWipe</value></data>
+  <data name="Set_Defaults" xml:space="preserve"><value>Defaults</value></data>
+  <data name="Set_General" xml:space="preserve"><value>General</value></data>
+  <data name="Set_Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Set_Theme" xml:space="preserve"><value>Theme</value></data>
+  <data name="Set_ThemeSystem" xml:space="preserve"><value>Same as Windows</value></data>
+  <data name="Set_ThemeLight" xml:space="preserve"><value>Light</value></data>
+  <data name="Set_ThemeDark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Set_Cleanup" xml:space="preserve"><value>Cleanup</value></data>
+  <data name="Set_Secure" xml:space="preserve"><value>“Secure delete” – checked when opened</value></data>
+  <data name="Set_TempAge" xml:space="preserve"><value>Temporary files – checked if older than</value></data>
+  <data name="Set_Age1h" xml:space="preserve"><value>1 hour</value></data>
+  <data name="Set_Age24h" xml:space="preserve"><value>24 hours</value></data>
+  <data name="Set_Age7d" xml:space="preserve"><value>7 days</value></data>
+  <data name="Set_UnknownMin" xml:space="preserve"><value>Unknown caches – show from</value></data>
+  <data name="Set_Size1" xml:space="preserve"><value>1 MB</value></data>
+  <data name="Set_Size10" xml:space="preserve"><value>10 MB</value></data>
+  <data name="Set_Size100" xml:space="preserve"><value>100 MB</value></data>
+  <data name="Set_Exclusions" xml:space="preserve"><value>Exclusions – folders never offered for cleanup</value></data>
+  <data name="Help_Exclusions" xml:space="preserve"><value>Nothing in these folders (or the folders themselves) is offered for cleanup – not in “General cleanup”, not in “Programs”, not among uninstall leftovers. Add them here or right-click a row in the preview → “Never show this”. Registry records are not affected.</value></data>
+  <data name="Set_AddFolder" xml:space="preserve"><value>Add folder…</value></data>
+  <data name="Set_Remove" xml:space="preserve"><value>Remove</value></data>
+  <data name="Set_Uninstall" xml:space="preserve"><value>Uninstall</value></data>
+  <data name="Set_Restore" xml:space="preserve"><value>“Create a restore point” – checked when opened</value></data>
+  <data name="Set_Where" xml:space="preserve"><value>Settings are stored in: {0}</value></data>
+  <data name="Set_WherePortable" xml:space="preserve"><value>Portable mode – settings are stored next to the program: {0}</value></data>
+  <data name="Gen_NeverShow" xml:space="preserve"><value>Never show this</value></data>
+  <data name="Gen_NeverShowConfirm" xml:space="preserve"><value>This folder (and everything in it) will no longer be offered for cleanup:
+
+{0}
+
+You can undo this in Settings → Exclusions. Add it?</value></data>
+  <data name="Help_Title" xml:space="preserve"><value>Help – MaxaWipe</value></data>
+  <data name="About_Title" xml:space="preserve"><value>About MaxaWipe</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Cleans the traces Windows and programs leave on disk and uninstalls programs completely – with no leftovers.</value></data>
+  <data name="About_Privacy" xml:space="preserve"><value>Privacy: the program does not connect to the internet, has no telemetry and sends nothing. It keeps no list of what was deleted and writes no logs.</value></data>
+  <data name="About_License" xml:space="preserve"><value>Free software. No third-party libraries – it uses only what is built into Windows (including SQLite for Firefox history).</value></data>
+  <data name="About_Donate" xml:space="preserve"><value>Support MaxaWipe</value></data>
+  <data name="Guide_Start_T" xml:space="preserve"><value>In short</value></data>
+  <data name="Guide_Start_B" xml:space="preserve"><value>MaxaWipe has two tabs: “Programs” (cleaning and uninstalling installed programs) and “General cleanup” (Windows traces). Nothing is deleted before you see the dry-run list and confirm. Every type has a (?) with an explanation – hover over it.</value></data>
+  <data name="Guide_Programs_T" xml:space="preserve"><value>The “Programs” tab</value></data>
+  <data name="Guide_Programs_B" xml:space="preserve"><value>The list is like “Programs and Features” plus Microsoft Store apps. For the selected program the bottom panel shows what can be cleaned: cache, logs, crash reports, and for known programs (browsers, Office etc.) also history, cookies and passwords. “Clean this program” shows a preview and deletes only what is checked. Use the checkboxes in the first column to select several programs for “Clean selected”, “Uninstall selected” or “Clean and uninstall”.</value></data>
+  <data name="Guide_Uninstall_T" xml:space="preserve"><value>Complete uninstall</value></data>
+  <data name="Guide_Uninstall_B" xml:space="preserve"><value>“Uninstall…” closes the program (forcibly only if you allow it), creates a restore point (optional), runs its own uninstaller and then searches for leftovers: folders, registry, autostart, shortcuts, context menu, services, scheduled tasks. Leftovers are shown as a dry run – sure ones checked, doubtful ones not. If the uninstaller is missing or broken, there is “forced” uninstall. Shared components (Visual C++, .NET) and system folders are never touched.</value></data>
+  <data name="Guide_General_T" xml:space="preserve"><value>The “General cleanup” tab</value></data>
+  <data name="Guide_General_B" xml:space="preserve"><value>“Preview (dry run)” finds the traces and lists them by type with count and size. Change the checks if you want and press “Clean”. After cleaning the list is searched again. “Secure delete” overwrites files before deleting them (slower; not guaranteed on SSDs).</value></data>
+  <data name="Guide_Levels_T" xml:space="preserve"><value>The three levels</value></data>
+  <data name="Guide_Levels_B" xml:space="preserve"><value>1) Windows in general: temporary files, thumbnails, Recent, Jump Lists, Prefetch, crash reports, Recycle Bin. 2) Known programs from a built-in database: browsers (all profiles), Office, Acrobat, players, archivers, Viber etc. 3) “Unknown caches”: caches of programs MaxaWipe does not know – all unchecked, you decide.</value></data>
+  <data name="Guide_Marks_T" xml:space="preserve"><value>Colors and checks</value></data>
+  <data name="Guide_Marks_B" xml:space="preserve"><value>Checked = safe to clean. Unchecked and paler = doubtful – you may want to keep it. Red = cannot be undone (passwords): always unchecked and needs a second confirmation. ⚠ = you will have to sign in to an account again. Right-click a row → “Never show this” adds the folder to the exclusions.</value></data>
+  <data name="Guide_Reboot_T" xml:space="preserve"><value>“At restart” and files in use</value></data>
+  <data name="Guide_Reboot_B" xml:space="preserve"><value>A file currently used by an open program or by Windows cannot be deleted right away. Where possible it is marked for deletion at the next Windows start and counted separately. Close the program and try again if you want it removed now.</value></data>
+  <data name="Guide_Restore_T" xml:space="preserve"><value>Restore point</value></data>
+  <data name="Guide_Restore_B" xml:space="preserve"><value>Before uninstalling, Windows can create a restore point (optional, up to about a minute). If something goes wrong, System Restore brings back programs, drivers and the registry (personal files are not touched). If System Restore is turned off, MaxaWipe does not turn it on by itself – it asks whether to continue.</value></data>
+  <data name="Guide_Never_T" xml:space="preserve"><value>What MaxaWipe never touches</value></data>
+  <data name="Guide_Never_B" xml:space="preserve"><value>Browser bookmarks; Viber conversations; program settings (only the contents of cache folders are deleted); system folders, Program Files and shared components; the folders in the exclusions. Windows saved passwords are never read – only the names of the entries are shown.</value></data>
+  <data name="Guide_Privacy_T" xml:space="preserve"><value>Privacy</value></data>
+  <data name="Guide_Privacy_B" xml:space="preserve"><value>MaxaWipe does not connect to the internet and sends nothing. It writes no logs and keeps no record of what was deleted. The settings (language, theme, exclusions) are in %APPDATA%\MaxaWipe\settings.json, or next to the program in portable mode.</value></data>
+  <data name="Cat_Unknown" xml:space="preserve"><value>Unknown caches</value></data>
+  <data name="Help_Unknown" xml:space="preserve"><value>Folders with cache, temporary files, logs or crash reports of programs MaxaWipe does not know: portable programs, programs not listed in “Programs and Features”, leftovers of removed programs. Searched in AppData (Local, Roaming, LocalLow) and ProgramData; folders over 1 MB that are not in the other types or in “Programs” are shown. All are UNCHECKED – you decide. Only the folder contents are deleted – the folder itself and the program settings stay. If the program is open, some files are in use; the cache fills up again the next time it runs – that is normal. Hover over a row to see the full path.</value></data>
+  <data name="Btn_CredBackup" xml:space="preserve"><value>Back up passwords (Windows)…</value></data>
+  <data name="Help_CredBackup" xml:space="preserve"><value>Opens the Windows built-in backup of saved passwords. There you make an encrypted backup (.crd file) protected by your own password and can restore it later. MaxaWipe does not make a backup itself, so the passwords never leave Windows.</value></data>
+</root>

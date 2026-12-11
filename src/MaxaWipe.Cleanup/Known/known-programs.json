@@ -1,0 +1,82 @@
+{
+  "_info": "MaxaWipe – позната база (стъпка 6). Нова програма = нов запис тук, без промяна в кода. kind: chromium | firefox (обработват се от кода, всички профили); items: files | dir-contents | regkey | regvalues | ini-section | xml-children. category: cache | history | cookies | passwords | logs. Пътищата: %ПРОМЕНЛИВИ% и * в папките. Регистър – само HKCU. Отметките (bookmarks) никога не се пипат.",
+  "programs": [
+    { "id": "chrome", "name": "Google Chrome", "match": ["Google Chrome"], "exclude": [], "kind": "chromium",
+      "roots": ["%LOCALAPPDATA%\\Google\\Chrome\\User Data"], "processes": ["chrome"] },
+    { "id": "edge", "name": "Microsoft Edge", "match": ["Microsoft Edge"], "exclude": ["WebView2", "Update"], "kind": "chromium",
+      "roots": ["%LOCALAPPDATA%\\Microsoft\\Edge\\User Data"], "processes": ["msedge"] },
+    { "id": "brave", "name": "Brave", "match": ["Brave"], "exclude": [], "kind": "chromium",
+      "roots": ["%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data"], "processes": ["brave"] },
+    { "id": "vivaldi", "name": "Vivaldi", "match": ["Vivaldi"], "exclude": [], "kind": "chromium",
+      "roots": ["%LOCALAPPDATA%\\Vivaldi\\User Data"], "processes": ["vivaldi"] },
+    { "id": "opera", "name": "Opera", "match": ["Opera Stable", "Opera "], "exclude": ["GX"], "kind": "chromium",
+      "roots": ["%APPDATA%\\Opera Software\\Opera Stable", "%LOCALAPPDATA%\\Opera Software\\Opera Stable"], "processes": ["opera"] },
+    { "id": "operagx", "name": "Opera GX", "match": ["Opera GX"], "exclude": [], "kind": "chromium",
+      "roots": ["%APPDATA%\\Opera Software\\Opera GX Stable", "%LOCALAPPDATA%\\Opera Software\\Opera GX Stable"], "processes": ["opera"] },
+    { "id": "firefox", "name": "Mozilla Firefox", "match": ["Firefox"], "exclude": ["Maintenance"], "kind": "firefox",
+      "roots": ["%APPDATA%\\Mozilla\\Firefox"], "localRoot": "%LOCALAPPDATA%\\Mozilla\\Firefox", "processes": ["firefox"] },
+
+    { "id": "office", "name": "Microsoft Office", "match": ["Microsoft Office", "Microsoft 365"], "exclude": ["Language", "Proofing", "Click-to-Run"],
+      "processes": ["WINWORD", "EXCEL", "POWERPNT", "OUTLOOK", "MSACCESS", "ONENOTE"],
+      "items": [
+        { "category": "cache", "type": "dir-contents", "path": "%LOCALAPPDATA%\\Microsoft\\Office\\16.0\\OfficeFileCache", "recommended": false,
+          "note": "кешът на Office за OneDrive/SharePoint – ако има незаписани в облака промени, те може да се загубят" },
+        { "category": "history", "type": "files", "path": "%APPDATA%\\Microsoft\\Office\\Recent", "names": ["*.lnk", "*.url"] }
+      ] },
+    { "id": "acrobat", "name": "Adobe Acrobat / Reader", "match": ["Adobe Acrobat", "Acrobat Reader"], "exclude": [],
+      "processes": ["Acrobat", "AcroRd32"],
+      "items": [
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Adobe\\Adobe Acrobat\\DC\\AVGeneral\\cRecentFiles" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Adobe\\Adobe Acrobat\\DC\\AVGeneral\\cRecentFolders" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Adobe\\Acrobat Reader\\DC\\AVGeneral\\cRecentFiles" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Adobe\\Acrobat Reader\\DC\\AVGeneral\\cRecentFolders" },
+        { "category": "cache", "type": "dir-contents", "path": "%LOCALAPPDATA%\\Adobe\\Acrobat\\DC\\Cache" }
+      ] },
+    { "id": "vlc", "name": "VLC", "match": ["VLC media player"], "exclude": [], "processes": ["vlc"],
+      "items": [
+        { "category": "history", "type": "ini-section", "path": "%APPDATA%\\vlc\\vlc-qt-interface.ini", "section": "RecentsMRU" }
+      ] },
+    { "id": "potplayer", "name": "PotPlayer", "match": ["PotPlayer"], "exclude": [], "processes": ["PotPlayerMini64", "PotPlayerMini"],
+      "items": [
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\DAUM\\PotPlayer64\\RememberFiles" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\DAUM\\PotPlayerMini64\\RememberFiles" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\DAUM\\PotPlayerMini\\RememberFiles" }
+      ] },
+    { "id": "mpchc", "name": "MPC-HC", "match": ["MPC-HC"], "exclude": [], "processes": ["mpc-hc64", "mpc-hc"],
+      "items": [
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\MPC-HC\\MPC-HC\\Recent File List" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\MPC-HC\\MPC-HC\\MediaHistory" }
+      ] },
+    { "id": "wmp", "name": "Windows Media Player", "match": ["Windows Media Player"], "exclude": [], "processes": ["wmplayer"],
+      "items": [
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Microsoft\\MediaPlayer\\Player\\RecentFileList" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Microsoft\\MediaPlayer\\Player\\RecentURLList" }
+      ] },
+    { "id": "7zip", "name": "7-Zip", "match": ["7-Zip"], "exclude": [], "processes": ["7zFM"],
+      "items": [
+        { "category": "history", "type": "regvalues", "path": "HKCU\\Software\\7-Zip\\Compression", "names": ["ArcHistory"] },
+        { "category": "history", "type": "regvalues", "path": "HKCU\\Software\\7-Zip\\Extraction", "names": ["PathHistory"] },
+        { "category": "history", "type": "regvalues", "path": "HKCU\\Software\\7-Zip\\FM", "names": ["CopyHistory", "FolderHistory", "PanelPath0", "PanelPath1"] }
+      ] },
+    { "id": "winrar", "name": "WinRAR", "match": ["WinRAR"], "exclude": [], "processes": ["WinRAR"],
+      "items": [
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\WinRAR\\ArcHistory" },
+        { "category": "history", "type": "regkey", "path": "HKCU\\Software\\WinRAR\\DialogEditHistory" }
+      ] },
+    { "id": "notepadpp", "name": "Notepad++", "match": ["Notepad++"], "exclude": [], "processes": ["notepad++"],
+      "items": [
+        { "category": "history", "type": "xml-children", "path": "%APPDATA%\\Notepad++\\config.xml", "xpath": "NotepadPlus/History" },
+        { "category": "history", "type": "files", "path": "%APPDATA%\\Notepad++", "names": ["session.xml"] }
+      ] },
+    { "id": "viber", "name": "Viber", "match": ["Viber"], "exclude": [], "processes": ["Viber"],
+      "items": [
+        { "category": "cache", "type": "dir-contents", "path": "%APPDATA%\\ViberPC\\QtWebEngine\\*\\Cache" },
+        { "category": "logs", "type": "files", "path": "%APPDATA%\\ViberPC", "names": ["*.log"] }
+      ],
+      "note": "Разговорите на Viber НЕ се предлагат за триене." },
+    { "id": "paint", "name": "Paint", "match": ["Paint"], "exclude": ["Paint.NET", "PaintShop", "3D"], "processes": ["mspaint"], "windows": true,
+      "items": [ { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Applets\\Paint\\Recent File List" } ] },
+    { "id": "wordpad", "name": "WordPad", "match": ["WordPad"], "exclude": [], "processes": ["wordpad"], "windows": true,
+      "items": [ { "category": "history", "type": "regkey", "path": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Applets\\Wordpad\\Recent File List" } ] }
+  ]
+}

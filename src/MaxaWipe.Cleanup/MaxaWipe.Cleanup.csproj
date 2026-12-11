@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Почистване на следите. В стъпка 1 тук идва кодът от MaxaVault.Cleanup (v1.0.0), разширен с нови режими. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="MaxaWipe.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Познатата база (стъпка 6) – вътре в DLL-а. -->
+    <EmbeddedResource Include="Known\known-programs.json" LogicalName="MaxaWipe.Cleanup.known-programs.json" />
+  </ItemGroup>
+
+</Project>

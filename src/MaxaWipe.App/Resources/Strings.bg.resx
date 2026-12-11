@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Btn_Help" xml:space="preserve"><value>Помощ</value></data>
+  <data name="Btn_Settings" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Btn_OtherLanguage" xml:space="preserve"><value>English</value></data>
+  <data name="Tip_ComingLater" xml:space="preserve"><value>Идва в следваща версия.</value></data>
+  <data name="Tab_Programs" xml:space="preserve"><value>Програми</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>Общо почистване</value></data>
+  <data name="Btn_Refresh" xml:space="preserve"><value>Обнови</value></data>
+  <data name="Tip_Search" xml:space="preserve"><value>Търсене на програма</value></data>
+  <data name="Btn_CleanSelected" xml:space="preserve"><value>Почисти избраните</value></data>
+  <data name="Btn_UninstallSelected" xml:space="preserve"><value>Деинсталирай избраните</value></data>
+  <data name="Btn_CleanAndUninstall" xml:space="preserve"><value>Почисти и деинсталирай</value></data>
+  <data name="Col_Name" xml:space="preserve"><value>Програма</value></data>
+  <data name="Col_Publisher" xml:space="preserve"><value>Издател</value></data>
+  <data name="Col_Size" xml:space="preserve"><value>Размер</value></data>
+  <data name="Col_Cleanable" xml:space="preserve"><value>Може да се почисти</value></data>
+  <data name="Col_Version" xml:space="preserve"><value>Версия</value></data>
+  <data name="Btn_CleanThis" xml:space="preserve"><value>Почисти тази програма</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>Затвори</value></data>
+  <data name="Prog_Loading" xml:space="preserve"><value>Четене на програмите…</value></data>
+  <data name="Prog_Scanning" xml:space="preserve"><value>Проверка {0} / {1}…</value></data>
+  <data name="Prog_Count" xml:space="preserve"><value>{0} програми (Store: {1})</value></data>
+  <data name="Prog_Checked" xml:space="preserve"><value>Отметнати: {0} програми, за почистване {1}</value></data>
+  <data name="Prog_Running" xml:space="preserve"><value>работи в момента – затворете я, за да се почисти</value></data>
+  <data name="Prog_NothingToClean" xml:space="preserve"><value>Няма какво да се почисти за избраните програми (или категориите не са отметнати).</value></data>
+  <data name="Prog_ShortCache" xml:space="preserve"><value>кеш</value></data>
+  <data name="Prog_ShortLogs" xml:space="preserve"><value>логове</value></data>
+  <data name="Prog_ShortCrash" xml:space="preserve"><value>сривове</value></data>
+  <data name="Prog_None" xml:space="preserve"><value>няма</value></data>
+  <data name="Prog_CatCache" xml:space="preserve"><value>Кеш и временни файлове</value></data>
+  <data name="Prog_CatLogs" xml:space="preserve"><value>Логове</value></data>
+  <data name="Prog_CatCrash" xml:space="preserve"><value>Отчети за сривове</value></data>
+  <data name="Prog_CatHistory" xml:space="preserve"><value>История и последни файлове</value></data>
+  <data name="Prog_CatCookies" xml:space="preserve"><value>Бисквитки и влизания в сайтове</value></data>
+  <data name="Prog_CatPasswords" xml:space="preserve"><value>Запазени пароли</value></data>
+  <data name="Prog_LaterNote" xml:space="preserve"><value>(история, бисквитки и пароли – само за програмите от познатата база)</value></data>
+  <data name="Prog_SyncNote" xml:space="preserve"><value>Ако браузърът се синхронизира с акаунт, данните може да се върнат от облака – MaxaWipe трие само на този компютър.</value></data>
+  <data name="Prog_ShortHistory" xml:space="preserve"><value>история</value></data>
+  <data name="Prog_ShortCookies" xml:space="preserve"><value>бисквитки</value></data>
+  <data name="Prog_ShortPasswords" xml:space="preserve"><value>пароли</value></data>
+  <data name="Prog_ConfirmPasswords" xml:space="preserve"><value>ВНИМАНИЕ: ще бъдат изтрити ЗАПАЗЕНИТЕ ПАРОЛИ и данните за автоматично попълване (адреси, карти) на:
+
+{0}
+
+Това е НЕОБРАТИМО. Ако не ги помните или нямате копие (напр. в акаунт или мениджър на пароли), няма да можете да влезете в сайтовете.
+
+Наистина ли да ги изтрия?</value></data>
+  <data name="Cat_ProgHistory" xml:space="preserve"><value>История</value></data>
+  <data name="Help_ProgHistory" xml:space="preserve"><value>История на сърфирането и последни файлове на програмата (за браузърите: посетени страници, сесии, подсказки в адресната лента). Отметките НЕ се пипат. Програмата трябва да е затворена.</value></data>
+  <data name="Cat_ProgCookies" xml:space="preserve"><value>Бисквитки и данни на сайтове</value></data>
+  <data name="Help_ProgCookies" xml:space="preserve"><value>Бисквитките и данните, които сайтовете пазят в браузъра. След изтриването ще излезете от акаунтите си в сайтовете и ще трябва да влезете отново. По подразбиране – без отметка.</value></data>
+  <data name="Cat_ProgPasswords" xml:space="preserve"><value>Пароли и автопопълване</value></data>
+  <data name="Help_ProgPasswords" xml:space="preserve"><value>Запазените в браузъра пароли и данните за попълване на форми (адреси, карти). Изтриването е НЕОБРАТИМО – иска второ потвърждение. Ако браузърът се синхронизира с акаунт, паролите може да се върнат от облака. По подразбиране – без отметка.</value></data>
+  <data name="Cat_BrowserCache" xml:space="preserve"><value>Браузъри – кеш</value></data>
+  <data name="Help_BrowserCache" xml:space="preserve"><value>Кешът на Chrome, Edge, Firefox, Brave, Opera и Vivaldi (всички профили) – копия на страници и картинки. Историята, бисквитките и паролите НЕ се пипат (те са в раздел „Програми“). Ако браузърът работи – без отметка.</value></data>
+  <data name="Cat_WindowsApps" xml:space="preserve"><value>Paint и WordPad – последни файлове</value></data>
+  <data name="Help_WindowsApps" xml:space="preserve"><value>Списъците „Последни файлове“ на вградените програми на Windows (Paint, WordPad).</value></data>
+  <data name="Prog_Later" xml:space="preserve"><value>идва в следваща версия (позната база за браузъри, Office и др.)</value></data>
+  <data name="Prog_LaterPasswords" xml:space="preserve"><value>идва в следваща версия – по подразбиране НЕ е отметнато, изтриването е необратимо</value></data>
+  <data name="Cat_ProgCache" xml:space="preserve"><value>Кеш</value></data>
+  <data name="Help_ProgCache" xml:space="preserve"><value>Подпапки с имена като Cache, Code Cache, GPUCache, Temp в папките на програмата (AppData, ProgramData). Трие се само съдържанието им; програмата ги прави отново. Настройките не се пипат. Ако програмата работи – без отметка.</value></data>
+  <data name="Cat_ProgLogs" xml:space="preserve"><value>Логове</value></data>
+  <data name="Help_ProgLogs" xml:space="preserve"><value>Подпапки Logs / Log на програмата – дневници на работата ѝ (в тях може да има имена на файлове, сайтове, акаунти). Трие се само съдържанието.</value></data>
+  <data name="Cat_ProgCrash" xml:space="preserve"><value>Сривове</value></data>
+  <data name="Help_ProgCrash" xml:space="preserve"><value>Подпапки Crashpad, CrashReports, Crashes на програмата – отчети и копия на паметта при сривове. Трие се само съдържанието.</value></data>
+  <data name="Btn_UninstallThis" xml:space="preserve"><value>Деинсталирай…</value></data>
+  <data name="Un_Title" xml:space="preserve"><value>MaxaWipe – пълно деинсталиране</value></data>
+  <data name="Un_Intro" xml:space="preserve"><value>Натиснете „Деинсталирай“. Първо се прави точка за възстановяване на Windows, после се пуска деинсталаторът на програмата, а накрая се показват остатъците – нищо не се трие без потвърждение.</value></data>
+  <data name="Un_Step1" xml:space="preserve"><value>Точка за възстановяване на Windows</value></data>
+  <data name="Un_Step2" xml:space="preserve"><value>Деинсталаторът на програмата</value></data>
+  <data name="Un_Step2Forced" xml:space="preserve"><value>Принудително деинсталиране (без деинсталатора)</value></data>
+  <data name="Un_Step3" xml:space="preserve"><value>Търсене на остатъци</value></data>
+  <data name="Un_Step4" xml:space="preserve"><value>Почистване на остатъците</value></data>
+  <data name="Un_Start" xml:space="preserve"><value>Деинсталирай</value></data>
+  <data name="Un_UninstallerDone" xml:space="preserve"><value>Деинсталаторът приключи</value></data>
+  <data name="Un_CleanLeftovers" xml:space="preserve"><value>Почисти остатъците</value></data>
+  <data name="Un_Force" xml:space="preserve"><value>Принудително (без деинсталатора)</value></data>
+  <data name="Help_Force" xml:space="preserve"><value>Деинсталаторът на програмата НЕ се пуска – направо се търсят и махат папката, записите и всичко останало от програмата. За програми с липсващ или повреден деинсталатор. Риск: ако програмата е инсталирала драйвери или общи файлове, те може да останат; затова първо се прави точка за възстановяване.</value></data>
+  <data name="Un_AskClose" xml:space="preserve"><value>„{0}“ работи в момента. Да я затворя (както с бутона X)? Незаписаната работа в нея може да се загуби.</value></data>
+  <data name="Un_AskKill" xml:space="preserve"><value>{0} процеса на програмата не се затварят. Да ги спра насила?</value></data>
+  <data name="Un_Cancelled" xml:space="preserve"><value>Отказано – нищо не е променено.</value></data>
+  <data name="Un_RestoreWorking" xml:space="preserve"><value>Прави се точка за възстановяване (може да отнеме до минута)…</value></data>
+  <data name="Un_AskNoRestoreDisabled" xml:space="preserve"><value>Възстановяването на системата е изключено на този компютър, затова не може да се направи точка за възстановяване (MaxaWipe не го включва сам).
+
+Да продължа БЕЗ точка за възстановяване?</value></data>
+  <data name="Un_AskNoRestoreFailed" xml:space="preserve"><value>Точката за възстановяване не можа да се направи (код {0}).
+
+Да продължа БЕЗ точка за възстановяване?</value></data>
+  <data name="Un_Running" xml:space="preserve"><value>Деинсталаторът на програмата работи – следвайте неговите прозорци. Ако приключи, а MaxaWipe още чака, натиснете „Деинсталаторът приключи“.</value></data>
+  <data name="Un_AskForceStill" xml:space="preserve"><value>Деинсталаторът приключи, но програмата още е в списъка на Windows (отказано или неуспешно).
+
+Да направя принудително деинсталиране (махане на папката, записите и остатъците без деинсталатора)?</value></data>
+  <data name="Un_StillInstalled" xml:space="preserve"><value>Програмата остава инсталирана.</value></data>
+  <data name="Un_AskForceNoUninstaller" xml:space="preserve"><value>Деинсталаторът на програмата липсва или не може да се пусне.
+
+Да направя принудително деинсталиране (махане на папката, записите и остатъците)?</value></data>
+  <data name="Un_Searching" xml:space="preserve"><value>Търсене на остатъци…</value></data>
+  <data name="Un_NoLeftovers" xml:space="preserve"><value>Няма остатъци – програмата е махната напълно.</value></data>
+  <data name="Un_LeftoversFound" xml:space="preserve"><value>Това е останало от програмата (нищо още не е изтрито). Сигурните са отметнати, съмнителните – не. Натиснете „Почисти остатъците“.</value></data>
+  <data name="Cat_LeftFolders" xml:space="preserve"><value>Папки и файлове</value></data>
+  <data name="Help_LeftFolders" xml:space="preserve"><value>Папката на програмата и папките ѝ с данни (Program Files, AppData, ProgramData) – по точното име на програмата. Празната папка на издателя над тях също се маха. Заетите файлове – при рестарт.</value></data>
+  <data name="Cat_LeftRegistry" xml:space="preserve"><value>Регистър</value></data>
+  <data name="Help_LeftRegistry" xml:space="preserve"><value>Записът на програмата в списъка на Windows и настройките ѝ в Software\Издател\Програма (HKCU и HKLM).</value></data>
+  <data name="Cat_LeftAutostart" xml:space="preserve"><value>Автостарт</value></data>
+  <data name="Help_LeftAutostart" xml:space="preserve"><value>Записи в Run / RunOnce, които пускат файл от папката на програмата при влизане в Windows.</value></data>
+  <data name="Cat_LeftShortcuts" xml:space="preserve"><value>Преки пътища</value></data>
+  <data name="Help_LeftShortcuts" xml:space="preserve"><value>Преки пътища в „Старт“ и на работния плот, които сочат към папката на програмата.</value></data>
+  <data name="Cat_LeftShell" xml:space="preserve"><value>Контекстно меню, COM и асоциации</value></data>
+  <data name="Help_LeftShell" xml:space="preserve"><value>Команди в менюто с десен бутон, разширения на Explorer (COM), App Paths – чийто файл е в папката на програмата. Асоциациите на файлове (ProgID) са без отметка – може да са общи.</value></data>
+  <data name="Cat_LeftServices" xml:space="preserve"><value>Услуги</value></data>
+  <data name="Help_LeftServices" xml:space="preserve"><value>Услуги на Windows, чийто файл е в папката на програмата – спират се и се махат.</value></data>
+  <data name="Cat_LeftTasks" xml:space="preserve"><value>Планирани задачи</value></data>
+  <data name="Help_LeftTasks" xml:space="preserve"><value>Задачи в Task Scheduler, които пускат файл от папката на програмата (напр. проверка за обновления).</value></data>
+  <data name="Cat_LeftShared" xml:space="preserve"><value>Общо – не се пипа</value></data>
+  <data name="Help_LeftShared" xml:space="preserve"><value>Неща, които приличат на програмата, но са общи (системни папки, папки с други програми, общи компоненти като Visual C++ и .NET). Само се показват.</value></data>
+  <data name="Un_RestoreOpt" xml:space="preserve"><value>Направи точка за възстановяване</value></data>
+  <data name="Help_RestoreOpt" xml:space="preserve"><value>Преди деинсталирането Windows прави точка за възстановяване (до около минута). Ако нещо се обърка, през „Възстановяване на системата“ компютърът може да се върне към състоянието отпреди – програмите, драйверите и регистъра (личните файлове не се пипат). По избор – без нея е по-бързо, но няма път назад.</value></data>
+  <data name="Un_Step1Skipped" xml:space="preserve"><value>Точка за възстановяване – пропусната (по избор)</value></data>
+  <data name="Batch_Title" xml:space="preserve"><value>MaxaWipe – групово деинсталиране</value></data>
+  <data name="Batch_Header" xml:space="preserve"><value>Деинсталиране на {0} програми</value></data>
+  <data name="Batch_HeaderUsage" xml:space="preserve"><value>Почистване и деинсталиране на {0} програми</value></data>
+  <data name="Batch_Intro" xml:space="preserve"><value>Програмите се деинсталират една след друга (тихо, където може). Накрая всички остатъци се показват заедно – нищо не се трие без потвърждение.</value></data>
+  <data name="Batch_IntroUsage" xml:space="preserve"><value>Програмите се деинсталират една след друга (тихо, където може). Накрая всички остатъци и следите, че програмите са ползвани (Prefetch, UserAssist, MUICache, Jump Lists, защитна стена…), се показват заедно – нищо не се трие без потвърждение.</value></data>
+  <data name="Batch_Start" xml:space="preserve"><value>Започни</value></data>
+  <data name="Batch_Cancel" xml:space="preserve"><value>Отказ</value></data>
+  <data name="Batch_Cancelling" xml:space="preserve"><value>Спиране след текущата програма (работещ деинсталатор не се прекъсва)…</value></data>
+  <data name="Batch_Silent" xml:space="preserve"><value>Тихо, където може</value></data>
+  <data name="Help_Silent" xml:space="preserve"><value>Деинсталаторите, които го позволяват, работят без прозорци: записана тиха команда, MSI (/qn), Inno Setup (/VERYSILENT), NSIS (/S) – видът се разпознава по самия файл. Останалите се пускат нормално и опашката чака, докато минете през прозорците им. Компютърът никога не се рестартира сам.</value></data>
+  <data name="Batch_ColState" xml:space="preserve"><value>Състояние</value></data>
+  <data name="Batch_Running" xml:space="preserve"><value>Деинсталиране… Ако някой деинсталатор отвори прозорци – следвайте ги. Ако е приключил, а опашката чака, натиснете „Деинсталаторът приключи“.</value></data>
+  <data name="Batch_St_Waiting" xml:space="preserve"><value>чака</value></data>
+  <data name="Batch_St_Running" xml:space="preserve"><value>деинсталира се…</value></data>
+  <data name="Batch_St_Removed" xml:space="preserve"><value>деинсталирана</value></data>
+  <data name="Batch_St_NeedsForce" xml:space="preserve"><value>деинсталаторът липсва или не успя</value></data>
+  <data name="Batch_St_Skipped" xml:space="preserve"><value>пропусната (отказ)</value></data>
+  <data name="Batch_St_Failed" xml:space="preserve"><value>грешка</value></data>
+  <data name="Batch_SilentMark" xml:space="preserve"><value>(тихо)</value></data>
+  <data name="Batch_Reboot" xml:space="preserve"><value>иска рестарт</value></data>
+  <data name="Batch_Forced" xml:space="preserve"><value>принудително</value></data>
+  <data name="Batch_NoLeftovers" xml:space="preserve"><value>без остатъци</value></data>
+  <data name="Batch_Cleaned" xml:space="preserve"><value>почистени остатъци: {0}</value></data>
+  <data name="Batch_Pending" xml:space="preserve"><value>при рестарт: {0}</value></data>
+  <data name="Batch_Failed" xml:space="preserve"><value>неуспешни: {0}</value></data>
+  <data name="Batch_RebootNote" xml:space="preserve"><value>Някои програми искат рестарт на Windows, за да завърши деинсталирането. MaxaWipe не рестартира сам – направете го, когато ви е удобно.</value></data>
+  <data name="Batch_NothingRemoved" xml:space="preserve"><value>Нито една програма не е деинсталирана – няма какво да се почисти.</value></data>
+  <data name="Batch_AskShared" xml:space="preserve"><value>Сред избраните има ОБЩИ КОМПОНЕНТИ, които ползват и други програми:
+
+{0}
+
+Ако ги махнете, някои програми може да спрат да работят. Продължаване?</value></data>
+  <data name="Batch_AskClose" xml:space="preserve"><value>Тези програми работят в момента:
+
+{0}
+
+Да ги затворя (както с бутона X)? Незаписаната работа в тях може да се загуби.</value></data>
+  <data name="Batch_AskForce" xml:space="preserve"><value>За тези програми деинсталаторът липсва, не тръгна или не ги махна:
+
+{0}
+
+Да направя принудително деинсталиране за тях (махане на папките, записите и остатъците)?</value></data>
+  <data name="Cat_Usage" xml:space="preserve"><value>Следи от използването</value></data>
+  <data name="Help_Usage" xml:space="preserve"><value>Windows помни, че програмата е била пускана, и след деинсталирането: Prefetch, UserAssist (броячът в „Старт“), MUICache, Compatibility Assistant, Jump Lists, правилата в защитната стена. Махат се само записите за файлове от папката на тази програма.</value></data>
+  <data name="Prev_Title" xml:space="preserve"><value>MaxaWipe – преглед на сухо</value></data>
+  <data name="Prev_Intro" xml:space="preserve"><value>Това ще бъде изтрито (нищо още не е изтрито). Махнете отметките на каквото искате да остане и натиснете „Почисти“.</value></data>
+  <data name="Msg_GeneralStart" xml:space="preserve"><value>Натиснете „Покажи на сухо“. Програмата само ще потърси следите и ще ги покаже – нищо не се трие, докато не натиснете „Почисти“.</value></data>
+  <data name="Help_DryRun" xml:space="preserve"><value>Търси следите, които Windows оставя, и ги показва по видове с брой и размер. НИЩО не се трие. Сигурните следи са отметнати; съмнителните (които може да искате да запазите) са без отметка. Отметките се сменят ръчно.</value></data>
+  <data name="Gen_NotAdmin" xml:space="preserve"><value>Програмата е пусната без администраторски права. Не се проверяват: Prefetch, C:\Windows\Temp, общите отчети за сривове, Minidump и MEMORY.DMP, записите за букви на дискове.</value></data>
+  <data name="Gen_Secure" xml:space="preserve"><value>Сигурно изтриване (презаписване)</value></data>
+  <data name="Help_Secure" xml:space="preserve"><value>Преди изтриване съдържанието на файловете (временни файлове, отчети за сривове, кошче) се презаписва със случайни данни, за да не може да се възстанови с програма за възстановяване. По-бавно е. На SSD презаписването не е гарантирано – дискът сам решава къде да пише. Записите в регистъра се махат и без това.</value></data>
+  <data name="Gen_Scanning" xml:space="preserve"><value>Търсене… (нищо не се трие)</value></data>
+  <data name="Gen_Cleaning" xml:space="preserve"><value>Почистване…</value></data>
+  <data name="Gen_Found" xml:space="preserve"><value>Намерени: {0} следи, {1}</value></data>
+  <data name="Gen_NothingFound" xml:space="preserve"><value>Няма намерени следи.</value></data>
+  <data name="Gen_Count" xml:space="preserve"><value>{0} бр.</value></data>
+  <data name="Gen_CountSize" xml:space="preserve"><value>{0} бр., {1}</value></data>
+  <data name="Gen_BinItems" xml:space="preserve"><value>{0} – {1} елемента</value></data>
+  <data name="Gen_Selected" xml:space="preserve"><value>Избрани: {0} ({1})</value></data>
+  <data name="Gen_Confirm" xml:space="preserve"><value>Ще бъдат изтрити {0} отметнати елемента ({1}).
+Това не може да се върне.
+
+Продължаване?</value></data>
+  <data name="Gen_Done" xml:space="preserve"><value>Почистени: {0} ({1} освободени).</value></data>
+  <data name="Gen_DonePending" xml:space="preserve"><value>Заети в момента – ще се изтрият при следващото пускане на Windows: {0}.</value></data>
+  <data name="Gen_DoneFailed" xml:space="preserve"><value>Не успяха (заети или без достъп): {0}. Затворете програмите, които може да ги ползват, и опитайте отново.</value></data>
+  <data name="Cat_Recent" xml:space="preserve"><value>„Последни“ файлове</value></data>
+  <data name="Help_Recent" xml:space="preserve"><value>Преки пътища в „Последни“ на Windows и Office (%APPDATA%\Microsoft\Windows\Recent и \Office\Recent): кои файлове и папки сте отваряли. Самите файлове не се пипат. Безопасно.</value></data>
+  <data name="Cat_RecentDocs" xml:space="preserve"><value>Explorer – последни документи (RecentDocs)</value></data>
+  <data name="Help_RecentDocs" xml:space="preserve"><value>Списъкът в регистъра, от който Explorer и менюто „Старт“ показват последните документи по вид (.docx, .jpg …). Безопасно – Windows започва списъка отначало.</value></data>
+  <data name="Cat_JumpList" xml:space="preserve"><value>Jump Lists – последни елементи</value></data>
+  <data name="Help_JumpList" xml:space="preserve"><value>Последните файлове в списъка при десен бутон върху програма в лентата на задачите (Explorer, Word, Excel, Notepad …) и в „Бърз достъп“. Махат се поотделно; закачените (pinned) остават.</value></data>
+  <data name="Cat_JumpListFiles" xml:space="preserve"><value>Jump Lists – целите списъци</value></data>
+  <data name="Help_JumpListFiles" xml:space="preserve"><value>Целите файлове на списъците на всички програми. По-пълно почистване, но се губят и ЗАКАЧЕНИТЕ (pinned) елементи – затова е без отметка. Windows прави списъците отново.</value></data>
+  <data name="Cat_JumpListReport" xml:space="preserve"><value>Jump Lists – само за сведение</value></data>
+  <data name="Help_JumpListReport" xml:space="preserve"><value>Списъци на непознати програми, които съдържат търсеното. Само се показват.</value></data>
+  <data name="Cat_Office" xml:space="preserve"><value>Office {0} – последни файлове</value></data>
+  <data name="Help_Office" xml:space="preserve"><value>Списъкът „Последни“ в програмата на Office (файлове и папки). Махат се само записите; самите файлове не се пипат.</value></data>
+  <data name="Cat_Dialogs" xml:space="preserve"><value>Диалози „Отвори“ / „Запиши като“</value></data>
+  <data name="Help_Dialogs" xml:space="preserve"><value>Windows помни последните файлове и папки в диалозите „Отвори“ и „Запиши като“ на всички програми. След почистването диалозите се отварят в папката по подразбиране.</value></data>
+  <data name="Cat_TypedPaths" xml:space="preserve"><value>Explorer – адресна лента</value></data>
+  <data name="Help_TypedPaths" xml:space="preserve"><value>Пътищата, които сте писали в адресната лента на Explorer. Безопасно.</value></data>
+  <data name="Cat_RunMru" xml:space="preserve"><value>„Изпълни“ (Win+R)</value></data>
+  <data name="Help_RunMru" xml:space="preserve"><value>Командите, писани в прозореца „Изпълни“ (Win+R). Безопасно.</value></data>
+  <data name="Cat_Shellbags" xml:space="preserve"><value>Разгледани папки (shellbags)</value></data>
+  <data name="Help_Shellbags" xml:space="preserve"><value>Explorer помни всяка папка, която сте разглеждали (дори на флашки и изтрити папки), заедно с изгледа ѝ. След почистването Explorer забравя и изгледа на тези папки (размер на иконите, подредба) – те стават по подразбиране.</value></data>
+  <data name="Cat_Prefetch" xml:space="preserve"><value>Prefetch</value></data>
+  <data name="Help_Prefetch" xml:space="preserve"><value>C:\Windows\Prefetch – Windows помни кои програми сте пускали и кои файлове са чели. Изтриването е безопасно, но следващото пускане на програмите е малко по-бавно – затова е без отметка. Иска администраторски права.</value></data>
+  <data name="Cat_MountManager" xml:space="preserve"><value>Букви на дискове от VeraCrypt / MaxaVault</value></data>
+  <data name="Help_MountManager" xml:space="preserve"><value>Записи в регистъра (HKLM\SYSTEM\MountedDevices), че на компютъра са отваряни криптирани контейнери и с кои букви. Записите на отворените в момента не се пипат. Иска администраторски права.</value></data>
+  <data name="Cat_MountPoints2" xml:space="preserve"><value>Explorer – томове (MountPoints2)</value></data>
+  <data name="Help_MountPoints2" xml:space="preserve"><value>Explorer помни томовете на криптираните контейнери. Безопасно.</value></data>
+  <data name="Cat_Thumbs" xml:space="preserve"><value>Кеш на миниатюрите и иконите</value></data>
+  <data name="Help_Thumbs" xml:space="preserve"><value>Малки картинки на снимки, видео и документи, които Windows пази – дори на файлове, които вече ги няма или са били на флашка. Windows ги прави отново при нужда. Файловете, заети от Explorer, се изтриват при следващото пускане на Windows.</value></data>
+  <data name="Cat_TempUser" xml:space="preserve"><value>Временни файлове – потребител</value></data>
+  <data name="Help_TempUser" xml:space="preserve"><value>Папката %TEMP% на потребителя. Отметнати са само нещата, непроменяни повече от 24 часа (сменя се от „Настройки“); по-новите може да ги ползва отворена програма – без отметка. Заетите файлове се пропускат.</value></data>
+  <data name="Cat_TempWindows" xml:space="preserve"><value>Временни файлове – Windows</value></data>
+  <data name="Help_TempWindows" xml:space="preserve"><value>C:\Windows\Temp. Както при временните файлове на потребителя – отметнато е само по-старото от 24 часа. Иска администраторски права.</value></data>
+  <data name="Cat_Crash" xml:space="preserve"><value>Отчети за сривове</value></data>
+  <data name="Help_Crash" xml:space="preserve"><value>Отчети за грешки на Windows (WER) и копия на паметта при сривове (CrashDumps, Minidump, MEMORY.DMP). В тях може да има части от отворени файлове. Нужни са само при търсене на причина за срив.</value></data>
+  <data name="Cat_Bin" xml:space="preserve"><value>Кошче</value></data>
+  <data name="Help_Bin" xml:space="preserve"><value>Изпразва кошчето на всеки диск. С „Сигурно изтриване“ съдържанието се презаписва преди това, а описанията (име, път, дата на изтриване) също се махат.</value></data>
+  <data name="Btn_DryRun" xml:space="preserve"><value>Покажи на сухо</value></data>
+  <data name="Btn_Clean" xml:space="preserve"><value>Почисти</value></data>
+  <data name="Msg_NotAdmin" xml:space="preserve"><value>без администраторски права – част от почистването няма да е възможно</value></data>
+  <data name="Msg_About" xml:space="preserve"><value>{0} {1} {2}
+
+Чисти следите, които Windows и програмите оставят на диска, и деинсталира програми напълно.
+Безплатна програма.</value></data>
+  <data name="Err_SettingsSave" xml:space="preserve"><value>Настройките не можаха да се запишат.</value></data>
+  <data name="Cat_WinCreds" xml:space="preserve"><value>Запазени пароли на Windows</value></data>
+  <data name="Help_WinCreds" xml:space="preserve"><value>Записите в „Диспечер на идентификационни данни“ на Windows: мрежови папки и NAS, отдалечен работен плот, Git, Office, OneDrive и други програми. Показват се само имената, потребителят, видът и датата – САМИТЕ ПАРОЛИ НЕ СЕ ЧЕТАТ. Всички са без отметка. Изтриването е НЕОБРАТИМО и иска второ потвърждение. ⚠ = след изтриване ще трябва да влезете отново (Microsoft акаунт, OneDrive, Office, Teams, Xbox). Показват се записите на потребителя, с който работи MaxaWipe. „Уеб идентификационни данни“ (старите на Internet Explorer/Edge) не влизат.</value></data>
+  <data name="CredKind_Generic" xml:space="preserve"><value>обща</value></data>
+  <data name="CredKind_Domain" xml:space="preserve"><value>Windows (мрежа)</value></data>
+  <data name="CredKind_Cert" xml:space="preserve"><value>сертификат</value></data>
+  <data name="CredKind_Other" xml:space="preserve"><value>друга</value></data>
+  <data name="Cred_CriticalNote" xml:space="preserve"><value>⚠ След изтриване програмата (Microsoft акаунт, OneDrive, Office, Teams, Xbox …) ще поиска да влезете отново.</value></data>
+  <data name="Cred_Confirm" xml:space="preserve"><value>ВНИМАНИЕ: ще бъдат изтрити НЕОБРАТИМО {0} запазени пароли на Windows:
+
+{1}
+
+Ако искате копие, натиснете „Не“ и после „Копие на паролите (Windows)…“.
+Да ги изтрия ли?</value></data>
+  <data name="Cred_ConfirmCritical" xml:space="preserve"><value>⚠ Някои от тях са на акаунти – след изтриване ще трябва да влезете отново.</value></data>
+  <data name="Btn_Cancel" xml:space="preserve"><value>Отказ</value></data>
+  <data name="Btn_About" xml:space="preserve"><value>Относно…</value></data>
+  <data name="Prog_SelfUninstall" xml:space="preserve"><value>MaxaWipe не може да деинсталира сам себе си – програмата би спряла по средата.
+За да го махнете, използвайте „Програми и компоненти“ на Windows (или „Приложения“ в Настройките на Windows). Деинсталаторът на MaxaWipe маха и неговите настройки.</value></data>
+  <data name="Set_Title" xml:space="preserve"><value>Настройки – MaxaWipe</value></data>
+  <data name="Set_Defaults" xml:space="preserve"><value>По подразбиране</value></data>
+  <data name="Set_General" xml:space="preserve"><value>Общи</value></data>
+  <data name="Set_Language" xml:space="preserve"><value>Език</value></data>
+  <data name="Set_Theme" xml:space="preserve"><value>Тема</value></data>
+  <data name="Set_ThemeSystem" xml:space="preserve"><value>Като Windows</value></data>
+  <data name="Set_ThemeLight" xml:space="preserve"><value>Светла</value></data>
+  <data name="Set_ThemeDark" xml:space="preserve"><value>Тъмна</value></data>
+  <data name="Set_Cleanup" xml:space="preserve"><value>Почистване</value></data>
+  <data name="Set_Secure" xml:space="preserve"><value>„Сигурно изтриване“ – отметнато при отваряне</value></data>
+  <data name="Set_TempAge" xml:space="preserve"><value>Временни файлове – отмятай по-старите от</value></data>
+  <data name="Set_Age1h" xml:space="preserve"><value>1 час</value></data>
+  <data name="Set_Age24h" xml:space="preserve"><value>24 часа</value></data>
+  <data name="Set_Age7d" xml:space="preserve"><value>7 дни</value></data>
+  <data name="Set_UnknownMin" xml:space="preserve"><value>Непознати кешове – показвай от</value></data>
+  <data name="Set_Size1" xml:space="preserve"><value>1 МБ</value></data>
+  <data name="Set_Size10" xml:space="preserve"><value>10 МБ</value></data>
+  <data name="Set_Size100" xml:space="preserve"><value>100 МБ</value></data>
+  <data name="Set_Exclusions" xml:space="preserve"><value>Изключения – папки, които никога не се предлагат за почистване</value></data>
+  <data name="Help_Exclusions" xml:space="preserve"><value>Нищо в тези папки (и самите те) не се показва за почистване – нито в „Общо почистване“, нито в „Програми“, нито в остатъците при деинсталиране. Добавят се оттук или с десен бутон върху ред в прегледа → „Никога не показвай това“. Записите в регистъра не се засягат.</value></data>
+  <data name="Set_AddFolder" xml:space="preserve"><value>Добави папка…</value></data>
+  <data name="Set_Remove" xml:space="preserve"><value>Махни</value></data>
+  <data name="Set_Uninstall" xml:space="preserve"><value>Деинсталиране</value></data>
+  <data name="Set_Restore" xml:space="preserve"><value>„Направи точка за възстановяване“ – отметнато при отваряне</value></data>
+  <data name="Set_Where" xml:space="preserve"><value>Настройките се пазят в: {0}</value></data>
+  <data name="Set_WherePortable" xml:space="preserve"><value>Преносим режим – настройките се пазят до програмата: {0}</value></data>
+  <data name="Gen_NeverShow" xml:space="preserve"><value>Никога не показвай това</value></data>
+  <data name="Gen_NeverShowConfirm" xml:space="preserve"><value>Тази папка (и всичко в нея) няма да се предлага за почистване:
+
+{0}
+
+Може да се върне от „Настройки“ → „Изключения“. Да я добавя ли?</value></data>
+  <data name="Help_Title" xml:space="preserve"><value>Помощ – MaxaWipe</value></data>
+  <data name="About_Title" xml:space="preserve"><value>Относно MaxaWipe</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Чисти следите, които Windows и програмите оставят на диска, и деинсталира програми напълно – без остатъци.</value></data>
+  <data name="About_Privacy" xml:space="preserve"><value>Поверителност: програмата не се свързва с интернет, няма телеметрия и нищо не изпраща. Не пази списък с изтритото и не пише логове.</value></data>
+  <data name="About_License" xml:space="preserve"><value>Безплатна програма. Без чужди библиотеки – ползва само вграденото в Windows (вкл. SQLite за историята на Firefox).</value></data>
+  <data name="About_Donate" xml:space="preserve"><value>Подкрепи MaxaWipe</value></data>
+  <data name="Guide_Start_T" xml:space="preserve"><value>Накратко</value></data>
+  <data name="Guide_Start_B" xml:space="preserve"><value>MaxaWipe има два раздела: „Програми“ (почистване и деинсталиране на инсталираните програми) и „Общо почистване“ (следите на Windows). Нищо не се трие, преди да видите списъка „на сухо“ и да потвърдите. До всеки вид има (?) с обяснение – задръжте мишката върху него.</value></data>
+  <data name="Guide_Programs_T" xml:space="preserve"><value>Раздел „Програми“</value></data>
+  <data name="Guide_Programs_B" xml:space="preserve"><value>Списъкът е като „Програми и компоненти“ плюс приложенията от Microsoft Store. За избраната програма долу се вижда какво може да се почисти: кеш, логове, отчети за сривове, а за познатите програми (браузъри, Office и др.) – и история, бисквитки, пароли. „Почисти тази програма“ показва преглед и трие само отметнатото. С отметките в първата колона се избират няколко програми за „Почисти избраните“, „Деинсталирай избраните“ или „Почисти и деинсталирай“.</value></data>
+  <data name="Guide_Uninstall_T" xml:space="preserve"><value>Пълно деинсталиране</value></data>
+  <data name="Guide_Uninstall_B" xml:space="preserve"><value>„Деинсталирай…“ затваря програмата (насила – само ако позволите), прави точка за възстановяване (по избор), пуска собствения ѝ деинсталатор и после търси остатъците: папки, регистър, автостарт, преки пътища, контекстно меню, услуги, планирани задачи. Остатъците се показват „на сухо“ – сигурните са отметнати, съмнителните не. Ако деинсталаторът липсва или е повреден, има „принудително“. Общите компоненти (Visual C++, .NET) и системните папки никога не се пипат.</value></data>
+  <data name="Guide_General_T" xml:space="preserve"><value>Раздел „Общо почистване“</value></data>
+  <data name="Guide_General_B" xml:space="preserve"><value>„Покажи на сухо“ намира следите и ги показва по видове с брой и размер. Сменете отметките, ако искате, и натиснете „Почисти“. След почистването списъкът се търси наново. „Сигурно изтриване“ презаписва файловете преди изтриване (по-бавно; на SSD не е гарантирано).</value></data>
+  <data name="Guide_Levels_T" xml:space="preserve"><value>Трите нива</value></data>
+  <data name="Guide_Levels_B" xml:space="preserve"><value>1) Общото на Windows: временни файлове, миниатюри, „Последни“, Jump Lists, Prefetch, сривове, кошче. 2) Познати програми по готова база: браузъри (всички профили), Office, Acrobat, плейъри, архиватори, Viber и др. 3) „Непознати кешове“: кеш на програми, които MaxaWipe не познава – всички без отметка, решавате вие.</value></data>
+  <data name="Guide_Marks_T" xml:space="preserve"><value>Цветове и отметки</value></data>
+  <data name="Guide_Marks_B" xml:space="preserve"><value>С отметка = сигурно за почистване. Без отметка и по-бледо = съмнително – може да искате да го запазите. Червено = необратимо (пароли): винаги без отметка и с второ потвърждение. ⚠ = след изтриване ще трябва да влезете отново в акаунт. Десен бутон върху ред → „Никога не показвай това“ добавя папката към изключенията.</value></data>
+  <data name="Guide_Reboot_T" xml:space="preserve"><value>„При рестарт“ и заети файлове</value></data>
+  <data name="Guide_Reboot_B" xml:space="preserve"><value>Файл, който в момента ползва отворена програма или Windows, не може да се изтрие веднага. Където е възможно, той се маркира за изтриване при следващото пускане на Windows и се брои отделно. Затворете програмата и опитайте пак, ако искате да се махне веднага.</value></data>
+  <data name="Guide_Restore_T" xml:space="preserve"><value>Точка за възстановяване</value></data>
+  <data name="Guide_Restore_B" xml:space="preserve"><value>Преди деинсталиране Windows може да направи точка за възстановяване (по избор, до около минута). Ако нещо се обърка, „Възстановяване на системата“ връща програмите, драйверите и регистъра (личните файлове не се пипат). Ако възстановяването в Windows е изключено, MaxaWipe не го включва сам – пита дали да продължи.</value></data>
+  <data name="Guide_Never_T" xml:space="preserve"><value>Какво MaxaWipe никога не пипа</value></data>
+  <data name="Guide_Never_B" xml:space="preserve"><value>Отметките (bookmarks) на браузърите; разговорите във Viber; настройките на програмите (трие се само съдържанието на кеш папките); системните папки, Program Files и общите компоненти; папките в изключенията. Запазените пароли на Windows никога не се четат – показват се само имената на записите.</value></data>
+  <data name="Guide_Privacy_T" xml:space="preserve"><value>Поверителност</value></data>
+  <data name="Guide_Privacy_B" xml:space="preserve"><value>MaxaWipe не се свързва с интернет и нищо не изпраща. Не пише логове и не пази какво е изтрито. Настройките (език, тема, изключения) са в %APPDATA%\MaxaWipe\settings.json или до програмата в преносим режим.</value></data>
+  <data name="Cat_Unknown" xml:space="preserve"><value>Непознати кешове</value></data>
+  <data name="Help_Unknown" xml:space="preserve"><value>Папки с кеш, временни файлове, логове или отчети за сривове на програми, които MaxaWipe не познава: преносими програми, програми без запис в „Програми и компоненти“, остатъци от махнати програми. Търси се в AppData (Local, Roaming, LocalLow) и ProgramData; показват се папките над 1 МБ, които не са в другите видове и в „Програми“. Всички са БЕЗ отметка – решавате вие. Трие се само съдържанието на папката – самата папка и настройките на програмата остават. Ако програмата е отворена, част от файловете са заети; кешът се пълни отново при следващото ѝ пускане – това е нормално. Пълният път се вижда, когато задържите мишката върху реда.</value></data>
+  <data name="Btn_CredBackup" xml:space="preserve"><value>Копие на паролите (Windows)…</value></data>
+  <data name="Help_CredBackup" xml:space="preserve"><value>Отваря вградения в Windows архив на запазените пароли. Там правите шифровано копие (файл .crd) с ваша парола и по-късно можете да ги възстановите. MaxaWipe не прави копие сам, за да не изнася паролите.</value></data>
+</root>

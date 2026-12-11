@@ -1,0 +1,164 @@
+<Window x:Class="MaxaWipe.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:l="clr-namespace:MaxaWipe.App.Localization"
+        xmlns:c="clr-namespace:MaxaWipe.App.Controls"
+        xmlns:g="clr-namespace:MaxaWipe.App.General"
+        Title="MaxaWipe" Width="1040" Height="720" MinWidth="760" MinHeight="480"
+        Icon="/Assets/maxawipe.ico"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel Margin="12">
+
+        <!-- Горе: лого, име, език, Настройки, Помощ. -->
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,0,10" LastChildFill="False">
+            <Image Source="/Assets/logo.png" Width="32" Height="32" DockPanel.Dock="Left" Margin="0,0,10,0"/>
+            <TextBlock Text="MaxaWipe" FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center" DockPanel.Dock="Left"/>
+            <Button x:Name="HelpButton" Content="{l:T Btn_Help}" DockPanel.Dock="Right" Padding="10,4" Margin="6,0,0,0" Click="Help_Click"/>
+            <Button x:Name="SettingsButton" Content="{l:T Btn_Settings}" DockPanel.Dock="Right" Padding="10,4" Margin="6,0,0,0"
+                    Click="Settings_Click"/>
+            <Button x:Name="LanguageButton" Content="{l:T Btn_OtherLanguage}" DockPanel.Dock="Right" Padding="10,4" Click="Language_Click"/>
+        </DockPanel>
+
+        <!-- Долу: версия и подпис. -->
+        <TextBlock x:Name="StatusText" DockPanel.Dock="Bottom" Margin="0,8,0,0" Opacity="0.7"/>
+
+        <TabControl>
+            <!-- Програмите: почистване и/или деинсталиране, поотделно или групово (стъпки 3–5). -->
+            <TabItem Header="{l:T Tab_Programs}">
+                <DockPanel Margin="8">
+                    <DockPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+                        <Button x:Name="RefreshButton" Content="{l:T Btn_Refresh}" DockPanel.Dock="Right" Padding="10,4" Margin="6,0,0,0" Click="Refresh_Click"/>
+                        <TextBlock x:Name="ProgStatus" DockPanel.Dock="Right" Margin="10,0,4,0" VerticalAlignment="Center" Opacity="0.75"/>
+                        <TextBox x:Name="SearchBox" ToolTip="{l:T Tip_Search}" TextChanged="Search_Changed" VerticalContentAlignment="Center"/>
+                    </DockPanel>
+                    <DockPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                            <Button x:Name="CleanSelectedButton" Content="{l:T Btn_CleanSelected}" Padding="12,6" Margin="0,0,6,0" IsEnabled="False" Click="CleanSelected_Click"/>
+                            <Button x:Name="UninstallSelectedButton" Content="{l:T Btn_UninstallSelected}" Padding="12,6" Margin="0,0,6,0" IsEnabled="False" Click="UninstallSelected_Click"/>
+                            <Button x:Name="CleanAndUninstallButton" Content="{l:T Btn_CleanAndUninstall}" Padding="12,6" IsEnabled="False" Click="CleanAndUninstall_Click"/>
+                        </StackPanel>
+                        <TextBlock x:Name="ProgTotals" VerticalAlignment="Center" Opacity="0.85"/>
+                    </DockPanel>
+
+                    <!-- Долният панел: какво може да се почисти за избраната програма. -->
+                    <Border x:Name="DetailsPanel" DockPanel.Dock="Bottom" Margin="0,8,0,0" Padding="10" CornerRadius="4" BorderThickness="1"
+                            BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" Visibility="Collapsed">
+                        <DockPanel>
+                            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,6">
+                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FontSize="14"/>
+                                <TextBlock Text="{Binding RunningText}" Margin="12,0,0,0" Foreground="{StaticResource DangerBrush}" VerticalAlignment="Center"/>
+                                <TextBlock Text="{l:T Prog_LaterNote}" Margin="16,0,0,0" Opacity="0.5" VerticalAlignment="Center" FontSize="11"
+                                           Visibility="{Binding NotKnown, Converter={StaticResource BoolToVis}}"/>
+                                <TextBlock Text="{Binding KnownNote}" Margin="16,0,0,0" Opacity="0.7" VerticalAlignment="Center" FontSize="11"
+                                           Visibility="{Binding IsKnown, Converter={StaticResource BoolToVis}}"/>
+                            </StackPanel>
+                            <StackPanel DockPanel.Dock="Right" VerticalAlignment="Bottom">
+                                <Button x:Name="UninstallThisButton" Content="{l:T Btn_UninstallThis}" Padding="12,6" Margin="0,0,0,6" Click="UninstallThis_Click"/>
+                                <Button x:Name="CleanThisButton" Content="{l:T Btn_CleanThis}" Padding="12,6" Click="CleanThis_Click"/>
+                            </StackPanel>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="24"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition/><RowDefinition/><RowDefinition/>
+                                </Grid.RowDefinitions>
+                                <CheckBox Grid.Row="0" Content="{l:T Prog_CatCache}" IsChecked="{Binding CleanCache}" IsEnabled="{Binding HasCache}"/>
+                                <c:HelpMark Grid.Row="0" Grid.Column="1" Key="Help_ProgCache"/>
+                                <TextBlock Grid.Row="0" Grid.Column="2" Text="{Binding CacheText}" Margin="10,0,0,0" Opacity="0.75" VerticalAlignment="Center"/>
+                                <CheckBox Grid.Row="1" Content="{l:T Prog_CatLogs}" IsChecked="{Binding CleanLogs}" IsEnabled="{Binding HasLogs}"/>
+                                <c:HelpMark Grid.Row="1" Grid.Column="1" Key="Help_ProgLogs"/>
+                                <TextBlock Grid.Row="1" Grid.Column="2" Text="{Binding LogsText}" Margin="10,0,0,0" Opacity="0.75" VerticalAlignment="Center"/>
+                                <CheckBox Grid.Row="2" Content="{l:T Prog_CatCrash}" IsChecked="{Binding CleanCrash}" IsEnabled="{Binding HasCrash}"/>
+                                <c:HelpMark Grid.Row="2" Grid.Column="1" Key="Help_ProgCrash"/>
+                                <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding CrashText}" Margin="10,0,0,0" Opacity="0.75" VerticalAlignment="Center"/>
+                                <!-- Стъпка 6: активни за програмите от познатата база (браузъри, Office, плейъри…). -->
+                                <CheckBox Grid.Row="0" Grid.Column="4" Content="{l:T Prog_CatHistory}" IsChecked="{Binding CleanHistory}" IsEnabled="{Binding HasHistory}"/>
+                                <c:HelpMark Grid.Row="0" Grid.Column="5" Key="Help_ProgHistory"/>
+                                <TextBlock Grid.Row="0" Grid.Column="6" Text="{Binding HistoryText}" Margin="10,0,0,0" Opacity="0.75" VerticalAlignment="Center"/>
+                                <CheckBox Grid.Row="1" Grid.Column="4" Content="{l:T Prog_CatCookies}" IsChecked="{Binding CleanCookies}" IsEnabled="{Binding HasCookies}"/>
+                                <c:HelpMark Grid.Row="1" Grid.Column="5" Key="Help_ProgCookies"/>
+                                <TextBlock Grid.Row="1" Grid.Column="6" Text="{Binding CookiesText}" Margin="10,0,0,0" Opacity="0.75" VerticalAlignment="Center"/>
+                                <CheckBox Grid.Row="2" Grid.Column="4" Content="{l:T Prog_CatPasswords}" IsChecked="{Binding CleanPasswords}" IsEnabled="{Binding HasPasswords}"
+                                          Foreground="{StaticResource DangerBrush}"/>
+                                <c:HelpMark Grid.Row="2" Grid.Column="5" Key="Help_ProgPasswords"/>
+                                <TextBlock Grid.Row="2" Grid.Column="6" Text="{Binding PasswordsText}" Margin="10,0,0,0" Opacity="0.75" VerticalAlignment="Center"/>
+                            </Grid>
+                        </DockPanel>
+                    </Border>
+
+                    <DataGrid x:Name="ProgramsGrid" AutoGenerateColumns="False" CanUserAddRows="False" CanUserDeleteRows="False" IsReadOnly="True"
+                              HeadersVisibility="Column" SelectionMode="Single" SelectionChanged="Programs_SelectionChanged"
+                              GridLinesVisibility="None" RowHeight="28" EnableRowVirtualization="True"
+                              VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="" Width="34" CanUserSort="False">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding IsChecked, UpdateSourceTrigger=PropertyChanged}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="{l:T Col_Name}" Width="*" SortMemberPath="Name">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                            <Image Source="{Binding Icon}" Width="20" Height="20" Margin="0,0,6,0"/>
+                                            <TextBlock Text="{Binding Name}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                                            <TextBlock Text="{Binding SourceText}" Margin="8,0,0,0" FontSize="11" Opacity="0.6" VerticalAlignment="Center"/>
+                                            <TextBlock Text="●" Margin="6,0,0,0" Foreground="{StaticResource BrandGreenBrush}" VerticalAlignment="Center"
+                                                       Visibility="{Binding IsRunning, Converter={StaticResource BoolToVis}}" ToolTip="{Binding RunningText}"/>
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="{l:T Col_Publisher}" Width="170" Binding="{Binding Publisher}" IsReadOnly="True"/>
+                            <DataGridTextColumn Header="{l:T Col_Version}" Width="100" Binding="{Binding Version}" IsReadOnly="True"/>
+                            <DataGridTextColumn Header="{l:T Col_Size}" Width="80" Binding="{Binding SizeText}" SortMemberPath="SizeSort" IsReadOnly="True"/>
+                            <DataGridTextColumn Header="{l:T Col_Cleanable}" Width="190" Binding="{Binding CleanableText}" SortMemberPath="CleanableSort" IsReadOnly="True"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </TabItem>
+
+            <!-- Общо почистване на Windows (стъпка 2): преглед „на сухо“ → отметки → „Почисти“. -->
+            <TabItem Header="{l:T Tab_General}">
+                <DockPanel Margin="8">
+                    <DockPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+                        <Button x:Name="DryRunButton" Content="{l:T Btn_DryRun}" Padding="12,6" Click="DryRun_Click" DockPanel.Dock="Left"/>
+                        <c:HelpMark Key="Help_DryRun" DockPanel.Dock="Left"/>
+                        <c:HelpMark Key="Help_CredBackup" DockPanel.Dock="Right"/>
+                        <Button x:Name="CredBackupButton" Content="{l:T Btn_CredBackup}" Padding="10,6" DockPanel.Dock="Right"
+                                Click="CredBackup_Click"/>
+                        <TextBlock x:Name="GenStatus" Margin="12,0,0,0" VerticalAlignment="Center" Opacity="0.75" TextTrimming="CharacterEllipsis"/>
+                    </DockPanel>
+                    <Border x:Name="NotAdminBanner" DockPanel.Dock="Top" Margin="0,0,0,8" Padding="8,6" CornerRadius="4"
+                            BorderThickness="1" BorderBrush="{StaticResource DangerBrush}" Visibility="Collapsed">
+                        <TextBlock Text="{l:T Gen_NotAdmin}" TextWrapping="Wrap"/>
+                    </Border>
+                    <DockPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
+                        <Button x:Name="CleanButton" Content="{l:T Btn_Clean}" Padding="16,6" DockPanel.Dock="Right" IsEnabled="False"
+                                Click="Clean_Click" Background="{StaticResource DangerBrush}" Foreground="White"/>
+                        <StackPanel Orientation="Horizontal" DockPanel.Dock="Left" VerticalAlignment="Center">
+                            <CheckBox x:Name="SecureBox" Content="{l:T Gen_Secure}" VerticalAlignment="Center"/>
+                            <c:HelpMark Key="Help_Secure"/>
+                        </StackPanel>
+                        <TextBlock x:Name="GenTotals" Margin="16,0,12,0" VerticalAlignment="Center" HorizontalAlignment="Right" Opacity="0.85"/>
+                    </DockPanel>
+                    <Grid>
+                        <TreeView x:Name="GenTree" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling">
+                            <TreeView.ItemContainerStyle>
+                                <Style TargetType="TreeViewItem" BasedOn="{StaticResource {x:Type TreeViewItem}}">
+                                    <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}"/>
+                                </Style>
+                            </TreeView.ItemContainerStyle>
+                        </TreeView>
+                        <TextBlock x:Name="GenEmpty" Text="{l:T Msg_GeneralStart}" HorizontalAlignment="Center" VerticalAlignment="Center"
+                                   Opacity="0.6" TextWrapping="Wrap" MaxWidth="440" TextAlignment="Center" IsHitTestVisible="False"/>
+                    </Grid>
+                </DockPanel>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

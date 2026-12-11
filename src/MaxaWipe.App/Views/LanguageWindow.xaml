@@ -1,0 +1,15 @@
+<Window x:Class="MaxaWipe.App.Views.LanguageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MaxaWipe" SizeToContent="WidthAndHeight" ResizeMode="NoResize"
+        Icon="/Assets/maxawipe.ico"
+        WindowStartupLocation="CenterScreen">
+    <!-- Двуезично, защото езикът още не е избран. Английският е пръв и по подразбиране (общото правило, 29.11.2026). -->
+    <StackPanel Margin="24" MinWidth="300">
+        <TextBlock Text="Choose language / Изберете език" FontSize="16" Margin="0,0,0,16"/>
+        <Button x:Name="EnButton" Content="English" Padding="12,8" Margin="0,0,0,8" Click="En_Click" IsDefault="True" HorizontalAlignment="Stretch"/>
+        <Button x:Name="BgButton" Content="Български" Padding="12,8" Click="Bg_Click" HorizontalAlignment="Stretch"/>
+        <TextBlock Text="The language can be changed later in Settings.&#x0a;Езикът може да се смени и по-късно от „Настройки“."
+                   Margin="0,16,0,0" Opacity="0.7" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>
