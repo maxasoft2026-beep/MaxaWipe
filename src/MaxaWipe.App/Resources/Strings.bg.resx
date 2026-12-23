@@ -284,7 +284,7 @@
   <data name="Help_Title" xml:space="preserve"><value>Помощ – MaxaWipe</value></data>
   <data name="About_Title" xml:space="preserve"><value>Относно MaxaWipe</value></data>
   <data name="About_Description" xml:space="preserve"><value>Чисти следите, които Windows и програмите оставят на диска, и деинсталира програми напълно – без остатъци.</value></data>
-  <data name="About_Privacy" xml:space="preserve"><value>Поверителност: програмата не се свързва с интернет, няма телеметрия и нищо не изпраща. Не пази списък с изтритото и не пише логове.</value></data>
+  <data name="About_Privacy" xml:space="preserve"><value>Поверителност: няма телеметрия. Програмата се свързва с интернет само за да провери за своя нова версия и изпраща само името и версията си. Не пази списък с изтритото и не пише логове.</value></data>
   <data name="About_License" xml:space="preserve"><value>Безплатна програма. Без чужди библиотеки – ползва само вграденото в Windows (вкл. SQLite за историята на Firefox).</value></data>
   <data name="About_Donate" xml:space="preserve"><value>Подкрепи MaxaWipe</value></data>
   <data name="Guide_Start_T" xml:space="preserve"><value>Накратко</value></data>
@@ -306,9 +306,17 @@
   <data name="Guide_Never_T" xml:space="preserve"><value>Какво MaxaWipe никога не пипа</value></data>
   <data name="Guide_Never_B" xml:space="preserve"><value>Отметките (bookmarks) на браузърите; разговорите във Viber; настройките на програмите (трие се само съдържанието на кеш папките); системните папки, Program Files и общите компоненти; папките в изключенията. Запазените пароли на Windows никога не се четат – показват се само имената на записите.</value></data>
   <data name="Guide_Privacy_T" xml:space="preserve"><value>Поверителност</value></data>
-  <data name="Guide_Privacy_B" xml:space="preserve"><value>MaxaWipe не се свързва с интернет и нищо не изпраща. Не пише логове и не пази какво е изтрито. Настройките (език, тема, изключения) са в %APPDATA%\MaxaWipe\settings.json или до програмата в преносим режим.</value></data>
+  <data name="Guide_Privacy_B" xml:space="preserve"><value>MaxaWipe няма телеметрия. Свързва се с интернет само за да провери за своя нова версия (maxasoft.app, най-много веднъж на ден) и да я свали; изпращат се само името и версията на програмата. Това се изключва от „Настройки“; преносимата версия проверява само когато поискате. Не пише логове и не пази какво е изтрито. Настройките (език, тема, изключения) са в %APPDATA%\MaxaWipe\settings.json или до програмата в преносим режим.</value></data>
   <data name="Cat_Unknown" xml:space="preserve"><value>Непознати кешове</value></data>
   <data name="Help_Unknown" xml:space="preserve"><value>Папки с кеш, временни файлове, логове или отчети за сривове на програми, които MaxaWipe не познава: преносими програми, програми без запис в „Програми и компоненти“, остатъци от махнати програми. Търси се в AppData (Local, Roaming, LocalLow) и ProgramData; показват се папките над 1 МБ, които не са в другите видове и в „Програми“. Всички са БЕЗ отметка – решавате вие. Трие се само съдържанието на папката – самата папка и настройките на програмата остават. Ако програмата е отворена, част от файловете са заети; кешът се пълни отново при следващото ѝ пускане – това е нормално. Пълният път се вижда, когато задържите мишката върху реда.</value></data>
   <data name="Btn_CredBackup" xml:space="preserve"><value>Копие на паролите (Windows)…</value></data>
   <data name="Help_CredBackup" xml:space="preserve"><value>Отваря вградения в Windows архив на запазените пароли. Там правите шифровано копие (файл .crd) с ваша парола и по-късно можете да ги възстановите. MaxaWipe не прави копие сам, за да не изнася паролите.</value></data>
+  <data name="Set_AutoUpdate" xml:space="preserve"><value>Автоматично обновяване</value></data>
+  <data name="Help_AutoUpdate" xml:space="preserve"><value>Веднъж на ден, при пускане, MaxaWipe проверява в maxasoft.app дали има по-нова версия. Изпращат се само името и версията на програмата. Новата версия се сваля на заден план, проверява се цифровият й подпис и се инсталира, когато затворите MaxaWipe.</value></data>
+  <data name="Btn_CheckUpdate" xml:space="preserve"><value>Провери за обновление</value></data>
+  <data name="Upd_Checking" xml:space="preserve"><value>Проверявам…</value></data>
+  <data name="Upd_UpToDate" xml:space="preserve"><value>Имате последната версия.</value></data>
+  <data name="Upd_Ready" xml:space="preserve"><value>Версия {0} е готова. Ще се инсталира, когато затворите MaxaWipe.</value></data>
+  <data name="Upd_Available" xml:space="preserve"><value>Има версия {0} на maxasoft.app.</value></data>
+  <data name="Upd_Failed" xml:space="preserve"><value>Проверката не успя. Опитайте по-късно.</value></data>
 </root>

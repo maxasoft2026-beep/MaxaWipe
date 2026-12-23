@@ -1,7 +1,7 @@
 <Project>
   <!-- Общи настройки за всички проекти на MaxaWipe. Номерът на версията се сменя само тук. -->
   <PropertyGroup>
-    <Version>1.0.1</Version>
+    <Version>1.1.0</Version>
     <Product>MaxaWipe</Product>
     <Company>MaxaSoft</Company>
     <Authors>MaxaSoft</Authors>

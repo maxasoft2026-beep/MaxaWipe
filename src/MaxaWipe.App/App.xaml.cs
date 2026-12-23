@@ -2,6 +2,8 @@ using System.Windows;
 using MaxaWipe.App.Localization;
 using MaxaWipe.App.Settings;
 using MaxaWipe.App.Views;
+using MaxaWipe.Core;
+using MaxaWipe.Core.Update;
 
 namespace MaxaWipe.App;
 
@@ -12,9 +14,22 @@ public partial class App : Application
 
     private static Mutex? _single;
 
+    /// <summary>Тихото обновяване.</summary>
+    public static Updater Updates { get; } = new(new UpdaterOptions());
+
+    /// <summary>Обновява се само инсталираната програма (има деинсталатор на Inno Setup), не преносимата.</summary>
+    public static bool CanInstallUpdates { get; } =
+        !AppSettings.IsPortable && System.IO.File.Exists(System.IO.Path.Combine(AppContext.BaseDirectory, "unins000.exe"));
+
+    private bool _running, _windowsEnding;
+
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
+
+        // Проба след обновяване: зарежда се всичко без прозорец; код 0 само ако е точно очакваната версия.
+        if (e.Args is ["--self-check", var expected]) { Shutdown(SelfCheck(expected)); return; }
+        if (CanInstallUpdates && Updates.InstallingNow()) { Shutdown(); return; }   // ще се отвори сама след обновяването
 
         // Само един екземпляр (два биха чистили/деинсталирали едно и също едновременно).
         _single = new Mutex(true, @"Local\MaxaWipe.App", out bool first);
@@ -60,6 +75,30 @@ public partial class App : Application
         var main = new MainWindow();
         MainWindow = main;
         main.Show();
+        _running = true;
+        SessionEnding += (_, _) => _windowsEnding = true;
+        if (CanInstallUpdates && Settings.AutoUpdate) _ = Task.Run(() => Updates.RunQuietAsync());
+    }
+
+    protected override void OnExit(ExitEventArgs e)
+    {
+        // При изключване на Windows не се инсталира – свалената версия чака следващото затваряне.
+        if (_running && !_windowsEnding && CanInstallUpdates) Updates.ApplyOnExit()?.Dispose();
+        base.OnExit(e);
+    }
+
+    private static int SelfCheck(string expected)
+    {
+        try
+        {
+            if (AppInfo.VersionText != expected) return 2;
+            Settings = AppSettings.Load();
+            Loc.Instance.Culture = Settings.Language == "en" ? Loc.English : Loc.Bulgarian;
+            _ = new MainWindow();
+            _ = new SettingsWindow();
+            return 0;
+        }
+        catch (Exception) { return 1; }
     }
 
     /// <summary>„en“/„bg“ от language.txt, записан от инсталатора до програмата, или null.</summary>

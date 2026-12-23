@@ -16,6 +16,10 @@
         <TextBlock Text="{l:T About_Description}" TextWrapping="Wrap" Margin="0,16,0,0"/>
         <TextBlock Text="{l:T About_Privacy}" TextWrapping="Wrap" Margin="0,12,0,0"/>
         <TextBlock Text="{l:T About_License}" TextWrapping="Wrap" Margin="0,12,0,0" Opacity="0.8"/>
+        <StackPanel Orientation="Horizontal" Margin="0,16,0,0">
+            <Button x:Name="UpdateButton" Content="{l:T Btn_CheckUpdate}" Padding="12,5" Click="Update_Click"/>
+            <TextBlock x:Name="UpdateText" Margin="12,0,0,0" Width="230" TextWrapping="Wrap" VerticalAlignment="Center"/>
+        </StackPanel>
         <TextBlock x:Name="DonateLine" Margin="0,16,0,0">
             <Hyperlink x:Name="DonateLink" Click="Donate_Click"><Run Text="{l:T About_Donate}"/></Hyperlink>
         </TextBlock>

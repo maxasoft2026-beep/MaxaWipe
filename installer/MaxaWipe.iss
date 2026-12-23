@@ -71,12 +71,14 @@ Filename: "{app}\MaxaWipe.exe"; Description: "{cm:LaunchApp}"; Flags: postinstal
 
 [UninstallDelete]
 Type: files; Name: "{app}\language.txt"
+; Свалените обновления и бележката за последната проверка.
+Type: filesandordirs; Name: "{app}\update"
 Type: filesandordirs; Name: "{userappdata}\MaxaWipe"
 
 [Code]
 procedure CurStepChanged(CurStep: TSetupStep);
 begin
-  if CurStep = ssPostInstall then
-    // Езикът на инсталатора – за първото пускане на програмата.
+  // Езикът на инсталатора – за първото пускане на програмата. Тихото обновяване не го сменя.
+  if (CurStep = ssPostInstall) and not (WizardSilent and FileExists(ExpandConstant('{app}\language.txt'))) then
     SaveStringToFile(ExpandConstant('{app}\language.txt'), ExpandConstant('{language}'), False);
 end;

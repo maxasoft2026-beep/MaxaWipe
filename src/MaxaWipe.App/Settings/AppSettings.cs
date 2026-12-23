@@ -32,6 +32,9 @@ public sealed class AppSettings
     /// <summary>„Направи точка за възстановяване“ отметнато при деинсталиране.</summary>
     public bool RestorePointByDefault { get; set; } = true;
 
+    /// <summary>Тихо обновяване (само за инсталираната програма).</summary>
+    public bool AutoUpdate { get; set; } = true;
+
     public static readonly int[] TempAgeChoices = [1, 24, 168];
     public static readonly int[] UnknownSizeChoices = [1, 10, 100];
 

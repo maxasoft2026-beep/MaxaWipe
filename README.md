@@ -12,7 +12,7 @@
 - **Full uninstall** (single or batch): optional restore point → the program's own uninstaller → leftovers search (folders, registry, services, scheduled tasks, shortcuts, autostart). Shared components (Visual C++, .NET) are never touched.
 - **Dry run first**: everything that would be deleted is shown before anything is deleted.
 - English and Bulgarian, light and dark theme, installer and portable version.
-- No telemetry, no internet connection, no ads.
+- No telemetry, no ads. The only internet connection is the check for a new version (once a day, can be turned off; sends only the program name and version). Updates are installed only with a valid MaxaSoft signature.
 
 What it does **not** touch: pagefile and hibernation file.
 
@@ -36,4 +36,4 @@ Published by **MaxaSoft** · author Ognyan Zdravkov.
 ---
 
 ## Български
-**MaxaWipe** е безплатна програма за Windows, която чисти следите, които Windows и програмите оставят на диска, и деинсталира програми без остатъци. Преди всяко триене показва какво ще бъде изтрито. Без телеметрия, без връзка с интернет. Готовите файлове (подписани) са в [Releases](../../releases) и на [maxasoft.app](https://maxasoft.app/).
+**MaxaWipe** е безплатна програма за Windows, която чисти следите, които Windows и програмите оставят на диска, и деинсталира програми без остатъци. Преди всяко триене показва какво ще бъде изтрито. Без телеметрия. Свързва се с интернет само за да провери за нова версия (веднъж на ден, може да се изключи; изпраща само името и версията си). Готовите файлове (подписани) са в [Releases](../../releases) и на [maxasoft.app](https://maxasoft.app/).

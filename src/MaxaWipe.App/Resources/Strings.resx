@@ -284,7 +284,7 @@ You can undo this in Settings → Exclusions. Add it?</value></data>
   <data name="Help_Title" xml:space="preserve"><value>Help – MaxaWipe</value></data>
   <data name="About_Title" xml:space="preserve"><value>About MaxaWipe</value></data>
   <data name="About_Description" xml:space="preserve"><value>Cleans the traces Windows and programs leave on disk and uninstalls programs completely – with no leftovers.</value></data>
-  <data name="About_Privacy" xml:space="preserve"><value>Privacy: the program does not connect to the internet, has no telemetry and sends nothing. It keeps no list of what was deleted and writes no logs.</value></data>
+  <data name="About_Privacy" xml:space="preserve"><value>Privacy: no telemetry. The program connects to the internet only to check for a new version of itself and sends only its name and version. It keeps no list of what was deleted and writes no logs.</value></data>
   <data name="About_License" xml:space="preserve"><value>Free software. No third-party libraries – it uses only what is built into Windows (including SQLite for Firefox history).</value></data>
   <data name="About_Donate" xml:space="preserve"><value>Support MaxaWipe</value></data>
   <data name="Guide_Start_T" xml:space="preserve"><value>In short</value></data>
@@ -306,9 +306,17 @@ You can undo this in Settings → Exclusions. Add it?</value></data>
   <data name="Guide_Never_T" xml:space="preserve"><value>What MaxaWipe never touches</value></data>
   <data name="Guide_Never_B" xml:space="preserve"><value>Browser bookmarks; Viber conversations; program settings (only the contents of cache folders are deleted); system folders, Program Files and shared components; the folders in the exclusions. Windows saved passwords are never read – only the names of the entries are shown.</value></data>
   <data name="Guide_Privacy_T" xml:space="preserve"><value>Privacy</value></data>
-  <data name="Guide_Privacy_B" xml:space="preserve"><value>MaxaWipe does not connect to the internet and sends nothing. It writes no logs and keeps no record of what was deleted. The settings (language, theme, exclusions) are in %APPDATA%\MaxaWipe\settings.json, or next to the program in portable mode.</value></data>
+  <data name="Guide_Privacy_B" xml:space="preserve"><value>MaxaWipe has no telemetry. It connects to the internet only to check for a new version of itself (maxasoft.app, at most once a day) and to download it; only the name and version of the program are sent. You can turn this off in Settings; the portable version checks only when you ask. It writes no logs and keeps no record of what was deleted. The settings (language, theme, exclusions) are in %APPDATA%\MaxaWipe\settings.json, or next to the program in portable mode.</value></data>
   <data name="Cat_Unknown" xml:space="preserve"><value>Unknown caches</value></data>
   <data name="Help_Unknown" xml:space="preserve"><value>Folders with cache, temporary files, logs or crash reports of programs MaxaWipe does not know: portable programs, programs not listed in “Programs and Features”, leftovers of removed programs. Searched in AppData (Local, Roaming, LocalLow) and ProgramData; folders over 1 MB that are not in the other types or in “Programs” are shown. All are UNCHECKED – you decide. Only the folder contents are deleted – the folder itself and the program settings stay. If the program is open, some files are in use; the cache fills up again the next time it runs – that is normal. Hover over a row to see the full path.</value></data>
   <data name="Btn_CredBackup" xml:space="preserve"><value>Back up passwords (Windows)…</value></data>
   <data name="Help_CredBackup" xml:space="preserve"><value>Opens the Windows built-in backup of saved passwords. There you make an encrypted backup (.crd file) protected by your own password and can restore it later. MaxaWipe does not make a backup itself, so the passwords never leave Windows.</value></data>
+  <data name="Set_AutoUpdate" xml:space="preserve"><value>Update automatically</value></data>
+  <data name="Help_AutoUpdate" xml:space="preserve"><value>Once a day, when MaxaWipe starts, it checks maxasoft.app for a newer version. Only the name and version of the program are sent. A new version is downloaded in the background, its digital signature is checked, and it is installed when you close MaxaWipe.</value></data>
+  <data name="Btn_CheckUpdate" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="Upd_Checking" xml:space="preserve"><value>Checking…</value></data>
+  <data name="Upd_UpToDate" xml:space="preserve"><value>You have the latest version.</value></data>
+  <data name="Upd_Ready" xml:space="preserve"><value>Version {0} is ready. It will be installed when you close MaxaWipe.</value></data>
+  <data name="Upd_Available" xml:space="preserve"><value>Version {0} is available at maxasoft.app.</value></data>
+  <data name="Upd_Failed" xml:space="preserve"><value>The check did not succeed. Please try again later.</value></data>
 </root>

@@ -20,6 +20,7 @@ public partial class SettingsWindow : Window
     {
         InitializeComponent();
         Show(_s);
+        UpdateLine.Visibility = App.CanInstallUpdates ? Visibility.Visible : Visibility.Collapsed;
         WhereText.Text = Loc.Instance.Format(AppSettings.IsPortable ? "Set_WherePortable" : "Set_Where", AppSettings.FilePath);
     }
 
@@ -27,6 +28,7 @@ public partial class SettingsWindow : Window
     {
         Select(LanguageBox, s.Language);
         Select(ThemeBox, s.Theme);
+        UpdateBox.IsChecked = s.AutoUpdate;
         SecureBox.IsChecked = s.SecureByDefault;
         Select(TempAgeBox, s.TempMinAgeHours.ToString());
         Select(UnknownMinBox, s.UnknownMinSizeMb.ToString());
@@ -70,6 +72,7 @@ public partial class SettingsWindow : Window
         var old = App.Settings;
         _s.Language = TagOf(LanguageBox);
         _s.Theme = TagOf(ThemeBox);
+        _s.AutoUpdate = UpdateBox.IsChecked == true;
         _s.SecureByDefault = SecureBox.IsChecked == true;
         _s.TempMinAgeHours = int.Parse(TagOf(TempAgeBox));
         _s.UnknownMinSizeMb = int.Parse(TagOf(UnknownMinBox));
@@ -80,6 +83,7 @@ public partial class SettingsWindow : Window
                          !old.Exclusions.SequenceEqual(_s.Exclusions, StringComparer.OrdinalIgnoreCase);
         App.Settings.Language = _s.Language;
         App.Settings.Theme = _s.Theme;
+        App.Settings.AutoUpdate = _s.AutoUpdate;
         App.Settings.SecureByDefault = _s.SecureByDefault;
         App.Settings.TempMinAgeHours = _s.TempMinAgeHours;
         App.Settings.UnknownMinSizeMb = _s.UnknownMinSizeMb;
